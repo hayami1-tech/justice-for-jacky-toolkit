@@ -48,6 +48,7 @@
     selected: state.selected,
     filter: state.filter,
     onSelect: (id) => selectCity(id, false),
+    onZoom: syncZoom,
   });
 
   function selectCity(id, fly) {
@@ -127,69 +128,60 @@
   }
 
   const STATUS = { ok: "st_ok", partial: "st_partial", unverified: "st_unv", plan: "st_plan" };
-  function blockHtml(b) {
-    let h = "";
-    if (b.heading) h += "<h3>" + E(b.heading) + "</h3>";
-    if (b.type === "timeline") {
-      h += '<ol class="timeline">' + b.items.map((it) =>
-        '<li class="tl st-' + esc(it.status) + '"><div class="tl-date">' + E(it.date) + '</div><div class="tl-body"><div class="tl-title">' + E(it.title) +
-        ' <span class="st">' + E(UI[STATUS[it.status]]) + "</span></div><p>" + E(it.text) + "</p>" + linksHtml(it.links) + "</div></li>"
-      ).join("") + "</ol>";
-    } else if (b.type === "props") {
-      h += propsHtml(b.props.map(([k, v]) => [k, E(v)])) + linksHtml(b.links);
-    } else if (b.type === "table") {
-      h += '<div class="table-scroll"><table class="plain"><thead><tr>' + b.cols.map((c) => "<th>" + E(c) + "</th>").join("") + "</tr></thead><tbody>" +
-        b.rows.map((r) => "<tr>" + r.map((c) => "<td>" + E(c) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
-      if (b.note) h += '<p class="note">' + E(b.note) + "</p>";
-      h += linksHtml(b.links);
-    } else if (b.type === "bullets") {
-      h += "<ul>" + b.items.map((t) => "<li>" + E(t) + "</li>").join("") + "</ul>" + linksHtml(b.links);
+  function renderCase() {
+    const details = D.case;
+    setText("h-case", tt(details.heading));
+    setText("case-intro", tt(details.intro));
+    setText("case-family", tt(details.family));
+    setText("poster-link", tt(details.posterLink));
+    $("poster-link").href = D.poster;
+    $("events").innerHTML = details.timeline.map((item) =>
+      '<li class="tl st-' + esc(item.status) + '"><div class="tl-date">' + E(item.date) +
+      '</div><div class="tl-body"><div class="tl-title">' + E(item.title) +
+      ' <span class="st">' + E(UI[STATUS[item.status]]) + "</span></div><p>" + E(item.text) +
+      "</p>" + linksHtml(item.links) + "</div></li>"
+    ).join("");
+  }
+
+  function renderActions() {
+    const { heading, flyers, share } = D.actions;
+    setText("h-support", tt(heading));
+    setText("h-flyers", tt(flyers.heading));
+    setText("flyers-caption", tt(flyers.caption));
+    const flyerAction = window.location.protocol === "file:" ? ' target="_blank" rel="noopener"' : " download";
+    $("flyer-list").innerHTML = flyers.files.map(({ code, name, pdf }) =>
+      '<li><a href="' + esc(pdf) + '"' + flyerAction + ' lang="' + esc(code) +
+      '" aria-label="' + esc(name + " · PDF") + '">' + esc(name) + "</a></li>"
+    ).join("");
+    setText("h-share", tt(share.heading));
+    setText("share-copy", tt(share.button));
+    setText("share-status", "");
+    $("share-address").setAttribute("aria-label", tt(share.urlLabel));
+    $("share-address").hidden = true;
+    renderDonations();
+  }
+
+  async function copyPageLink() {
+    const { share } = D.actions;
+    const url = new URL(window.location.href);
+    url.search = "";
+    url.hash = "";
+    const address = url.protocol === "file:" ? share.publicUrl : url.href;
+    const input = $("share-address");
+    try {
+      await navigator.clipboard.writeText(address);
+      if (document.activeElement === input) $("share-copy").focus();
+      input.hidden = true;
+      setText("share-status", tt(share.copied));
+    } catch {
+      input.value = address;
+      input.hidden = false;
+      input.focus();
+      input.select();
+      setText("share-status", tt(share.manual));
     }
-    return h;
   }
-  function renderSections() {
-    let html = "";
-    D.sections.forEach((s) => {
-      html += '<section id="' + esc(s.id) + '"><h2>' + E(s.heading) + "</h2>";
-      if (s.caption) html += '<p class="caption">' + E(s.caption) + "</p>";
-      if (s.intro) html += '<p class="caption">' + E(s.intro) + "</p>";
-      if (s.type === "bullets") {
-        html += "<ul>" + s.items.map((t) => "<li>" + E(t) + "</li>").join("") + "</ul>" + linksHtml(s.links);
-      } else if (s.type === "links") {
-        if (s.text) html += '<div class="callout">' + E(s.text) + "</div>";
-        html += linksHtml(s.links);
-      } else if (s.type === "props") {
-        html += propsHtml(s.props.map(([k, v]) => [k, E(v)])) + linksHtml(s.links);
-      } else if (s.type === "languages") {
-        s.groups.forEach((g) => {
-          html += "<h3>" + E(g.heading) + "</h3>" + propsHtml(g.props.map(([k, v]) => [k, E(v)])) + linksHtml(g.links);
-        });
-        if (s.note) html += '<p class="note">' + E(s.note) + "</p>";
-      } else if (s.type === "flyers") {
-        // compact flyer picker: one preview thumbnail + small language chips (PDF), tiny PNG links
-        const zh = s.flyers.find((f) => f.code === "zh") || s.flyers[0];
-        const pick =
-          '<div class="flyer-pick">' +
-            '<a class="flyer-thumb" href="' + esc(zh.pdf) + '" download aria-label="' + esc(tt(s.previewCaption)) + '">' +
-              '<img src="' + esc(zh.png) + '" alt="' + esc(tt(s.previewCaption)) + '" width="1075" height="1521" loading="lazy">' +
-              '<span class="thumb-cap">' + E(s.previewCaption) + "</span></a>" +
-            '<div class="flyer-langs">' +
-              '<p class="chips-label">' + E(s.langLabel) + "</p>" +
-              '<ul class="chips">' + s.flyers.map((f) =>
-                '<li><a href="' + esc(f.pdf) + '" download lang="' + esc(f.code) + '" aria-label="' + esc(f.name + " · PDF") + '">' + esc(f.name) + "</a></li>").join("") + "</ul>" +
-            "</div>" +
-          "</div>";
-        html += '<ol class="todo">' + s.items.map((it, idx) =>
-          "<li><h3>" + E(it.title) + "</h3><p>" + E(it.text) + "</p>" +
-          (idx === 0 ? (s.printNote ? '<p class="print-note">' + E(s.printNote) + "</p>" : "") + pick : "") +
-          linksHtml(it.links) + "</li>").join("") + "</ol>";
-      } else if (s.type === "composite") {
-        s.blocks.forEach((b) => { html += blockHtml(b); });
-      }
-      html += "</section>";
-    });
-    $("sections").innerHTML = html;
-  }
+
   function renderChangelog() {
     const box = $("changelog");
     if (!box) return;
@@ -205,21 +197,22 @@
   };
 
   function renderDonations() {
-    const box = $("donations");
-    const dn = D.donations;
-    if (!box) return;
-    box.hidden = !dn || dn.amount == null;
-    if (box.hidden) return;
-    const L = dn.labels || {};
-    const sym = dn.currency === "USD" ? "$" : (dn.currency ? dn.currency + " " : "");
-    const num = (n) => Number(n).toLocaleString("en-US");
-    setText("don-title", tt(L.title) || "");
-    setText("don-amount", sym + num(dn.amount));
-    setText("don-donors", dn.donors != null ? num(dn.donors) + " " + (tt(L.donors) || "") : "");
-    setText("don-asof", dn.asOf ? (tt(L.asOf) || "{t}").replace("{t}", dn.asOf) : "");
-    const link = $("don-link");
-    link.textContent = tt(L.button) || "GoFundMe";
-    if (dn.url) link.href = dn.url; else link.removeAttribute("href");
+    const donation = D.donations;
+    $("donations").hidden = !donation?.url;
+    if (!donation?.url) return;
+    const labels = donation.labels;
+    const locale = document.documentElement.lang;
+    const amount = new Intl.NumberFormat(locale, {
+      style: "currency", currency: donation.currency, maximumFractionDigits: 0,
+    });
+    const donors = new Intl.NumberFormat(locale);
+    setText("don-title", tt(labels.title));
+    $("don-link").href = donation.url;
+    setText("don-link", tt(labels.button));
+    $("don-snapshot").hidden = donation.amount == null;
+    setText("don-amount", donation.amount == null ? "" : amount.format(donation.amount));
+    setText("don-donors", donation.donors == null ? "" : " · " + donors.format(donation.donors) + " " + tt(labels.donors));
+    setText("don-asof", donation.asOf ? tt(labels.asOf).replace("{t}", donation.asOf) : "");
   }
 
   function setMapFilter(f) {
@@ -244,20 +237,23 @@
   function renderStatic() {
     const cur = LANGS.find((l) => l[0] === lang);
     document.documentElement.lang = cur[2];
-    document.title = tt(D.siteTitleShort);
+    document.title = tt(D.siteTitle);
     const setMeta = (sel, v) => { const m = document.querySelector(sel); if (m) m.setAttribute("content", v); };
     setMeta('meta[name="description"]', u("metaDesc"));
     setMeta('meta[property="og:title"]', tt(D.siteTitle));
     setMeta('meta[name="twitter:title"]', tt(D.siteTitle));
     setMeta('meta[property="og:description"]', u("metaDesc"));
-    setText("title-zh", D.titleLines[0]); setText("title-en", D.titleLines[1]); setText("title-ko", D.titleLines[2]);
+    setMeta('meta[name="twitter:description"]', u("metaDesc"));
+    setMeta('meta[property="og:image:alt"]', tt(D.posterAlt));
+    setMeta('meta[name="twitter:image:alt"]', tt(D.posterAlt));
     setText("brand", tt(D.siteTitleShort));
+    LANGS.forEach(([code], index) => setText("title-" + code, D.titleLines[index]));
+    $("poster").alt = tt(D.posterAlt);
     setText("intro", tt(D.intro));
     setText("updated", tt(D.lastUpdated));
-    setText("notice-lead", tt(D.notice.lead)); setText("notice-text", tt(D.notice.text));
+    setText("notice-text", tt(D.notice));
     setText("map-caption", tt(D.mapCaption));
     setText("footer", tt(D.footer));
-    $("poster").alt = tt(D.posterAlt);
     setText("h-map", u("map")); setText("h-list", u("list"));
     $("map-seg").setAttribute("aria-label", u("regionAria")); $("list-seg").setAttribute("aria-label", u("listRegionAria"));
     document.querySelectorAll("[data-fly]").forEach((b) => { b.textContent = u(b.getAttribute("data-fly")); });
@@ -281,8 +277,8 @@
     renderStatic();
     seg($("map-seg"), () => state.filter, setMapFilter);
     seg($("list-seg"), () => state.listFilter, setListFilter);
-    renderDonations();
-    renderCitySelect(); renderCityPanel(); renderTable(); renderSections(); renderChangelog(); renderLegend();
+    renderCitySelect(); renderCityPanel(); renderTable();
+    renderActions(); renderCase(); renderChangelog(); renderLegend();
     globe.refresh();
   }
   function setLang(code) {
@@ -292,17 +288,16 @@
   }
 
   $("poster").src = D.poster;
+  $("share-copy").addEventListener("click", copyPageLink);
   $("city-select").addEventListener("change", (e) => selectCity(e.target.value, true));
   const fly = { na: [-96, 40], eu: [10, 50], asia: [105, 35] };
   document.querySelectorAll("[data-fly]").forEach((b) => b.addEventListener("click", () => globe.animateTo(fly[b.getAttribute("data-fly")])));
-  const syncZoom = () => {
-    const z = globe.zoomBy(0);
-    $("zoom-out").disabled = z <= 1;
-    $("zoom-in").disabled = z >= 3;
-  };
-  $("zoom-out").addEventListener("click", () => { globe.zoomBy(-0.5); syncZoom(); });
-  $("zoom-in").addEventListener("click", () => { globe.zoomBy(0.5); syncZoom(); });
+  function syncZoom(zoom, min, max) {
+    $("zoom-out").disabled = zoom <= min;
+    $("zoom-in").disabled = zoom >= max;
+  }
+  $("zoom-out").addEventListener("click", () => globe.zoomBy(1 / Math.SQRT2));
+  $("zoom-in").addEventListener("click", () => globe.zoomBy(Math.SQRT2));
 
   renderAll();
-  syncZoom();
 })();

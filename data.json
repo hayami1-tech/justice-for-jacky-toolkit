@@ -1,8 +1,8 @@
 {
   "siteTitle": {
-    "zh": "全球游行声援信息实时工具包",
-    "en": "Global Solidarity March Real-time Toolkit",
-    "ko": "전 세계 연대 행진 정보 실시간 툴킷"
+    "zh": "梁杰财悼念与声援活动",
+    "en": "Memorial and Solidarity Events for Jacky Liang",
+    "ko": "재키 량 추모·연대 행사"
   },
   "siteTitleShort": {
     "zh": "全球游行声援工具包",
@@ -16,9 +16,9 @@
   ],
   "ui": {
     "map": {
-      "zh": "全球活动地图",
-      "en": "Global event map",
-      "ko": "전 세계 행사 지도"
+      "zh": "活动地图",
+      "en": "Event map",
+      "ko": "행사 지도"
     },
     "regionAria": {
       "zh": "地区筛选",
@@ -61,9 +61,9 @@
       "ko": "도시 선택"
     },
     "list": {
-      "zh": "按地区查看全部活动",
-      "en": "All events by region",
-      "ko": "지역별 전체 행사"
+      "zh": "活动列表",
+      "en": "Event list",
+      "ko": "행사 목록"
     },
     "cols": [
       {
@@ -188,9 +188,9 @@
       "ko": "예정"
     },
     "metaDesc": {
-      "zh": "梁杰财（Jacky）案全球声援活动：转动地球，查看各地悼念、集会和游行的时间地点与参与方式。",
-      "en": "Worldwide solidarity events for Jacky Liang: spin the globe to see the time, place and how to join vigils, rallies and marches.",
-      "ko": "재키 량 사건 전 세계 연대 행사: 지구본을 돌려 각지 추모·집회·행진의 시간, 장소, 참여 방법을 확인하세요."
+      "zh": "查看各地纪念梁杰财的悼念、集会和游行，包括时间、地点和活动来源。",
+      "en": "Find vigils, rallies and marches for Jacky Liang, with times, locations and event sources.",
+      "ko": "재키 량을 추모하는 각지의 모임, 집회, 행진과 시간, 장소, 출처를 확인하세요."
     },
     "tlDone": {
       "zh": "已发生",
@@ -235,16 +235,9 @@
     "ko": "검은 배경 포스터: 재키 량(Jacky Jie Cai Liang, 42세)의 흑백 초상, 위쪽에 3개 국어 제목 “전 세계 연대 행진 정보 실시간 툴킷”, 아래에 도시 이름 목록"
   },
   "notice": {
-    "lead": {
-      "zh": "出发前",
-      "en": "Before you go",
-      "ko": "가기 전에"
-    },
-    "text": {
-      "zh": "时间地点以主办方官方渠道为准，部分信息来自转发海报。保持和平理性，不与挑衅者冲突；家属公开表示“不要仇恨，不要报复，要正义”。",
-      "en": "Times and places follow the organizers' official channels; some details come from reposted posters. Stay peaceful and calm and do not engage with provocateurs; the family has said publicly: “No hate, no revenge—justice.”",
-      "ko": "시간과 장소는 주최 측 공식 채널을 따르세요. 일부 정보는 공유된 포스터에서 가져왔습니다. 평화롭고 차분하게 행동하고 도발에 대응하지 마세요. 유족은 “증오도 보복도 아닌 정의를”이라고 공개적으로 밝혔습니다."
-    }
+    "zh": "出发前请查看主办方最新公告。",
+    "en": "Check the organizer’s latest announcement before you go.",
+    "ko": "출발 전에 주최 측의 최신 공지를 확인하세요."
   },
   "donations": {
     "amount": 9363742,
@@ -256,9 +249,9 @@
     "source": "GoFundMe campaign data (current_amount 9363742 USD, donation_count 127130), read 2026-12-09 10:04 Berlin time",
     "labels": {
       "title": {
-        "zh": "GoFundMe 当前捐款总额",
-        "en": "Current GoFundMe total raised",
-        "ko": "현재 GoFundMe 모금액"
+        "zh": "捐款支持家属",
+        "en": "Support the family",
+        "ko": "유족 지원"
       },
       "donors": {
         "zh": "位捐款人",
@@ -266,21 +259,21 @@
         "ko": "명의 기부자"
       },
       "asOf": {
-        "zh": "截至 {t}（柏林时间）",
-        "en": "As of {t} (Berlin time)",
-        "ko": "{t} 기준(베를린 시간)"
+        "zh": "统计于 {t}（柏林时间）",
+        "en": "Recorded {t} (Berlin time)",
+        "ko": "{t} 집계(베를린 시간)"
       },
       "button": {
-        "zh": "前往 GoFundMe 捐款",
+        "zh": "前往 GoFundMe",
         "en": "Donate on GoFundMe",
         "ko": "GoFundMe에서 기부하기"
       }
     }
   },
   "mapCaption": {
-    "zh": "拖动地球，点击圆点查看当地活动",
-    "en": "Drag the globe, tap a dot to see local events",
-    "ko": "지구본을 드래그하고 점을 눌러 현지 행사를 확인하세요"
+    "zh": "拖动旋转 · 滚动或双指缩放 · 点城市查看活动",
+    "en": "Drag to rotate · Scroll or pinch to zoom · Select a city for events",
+    "ko": "드래그로 회전 · 스크롤 또는 두 손가락으로 확대·축소 · 도시를 선택해 행사 보기"
   },
   "legend": [
     {
@@ -597,9 +590,9 @@
             "ko": "현지 중국계 커뮤니티(UCA의 National Jacky Liang Day)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming",
           "note": {
@@ -1464,9 +1457,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         },
@@ -1497,9 +1490,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         },
@@ -1717,9 +1710,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -1891,9 +1884,9 @@
             "ko": "알 수 없음; 게시자는 300명 넘게 참석 의사를 밝혔다고 함"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -1984,9 +1977,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -2149,9 +2142,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -2238,9 +2231,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming",
           "note": {
@@ -2332,9 +2325,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -2654,9 +2647,9 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming",
           "note": {
@@ -2934,9 +2927,9 @@
             "ko": "현지 중국계 커뮤니티가 준비 중"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -3028,9 +3021,9 @@
           },
           "kind": "upcoming",
           "note": {
-            "zh": "12月7日已向警方报备；帖子回复确认 12月13日照常举行，协调通过 WhatsApp 群进行；路线可能变更，以群内通知为准",
-            "en": "Police were notified on Dec 7; replies under the post confirm the Dec 13 march is going ahead, coordinated through the WhatsApp group; the route may change, so follow notices in the group",
-            "ko": "12월 7일 경찰에 신고 완료; 게시물 댓글에서 12월 13일 행진 진행이 확인됨, 조정은 WhatsApp 그룹에서 진행; 경로는 바뀔 수 있으니 그룹 공지 확인"
+            "zh": "12 月 7 日已向警方报备。路线如有变更，以 WhatsApp 群通知为准。",
+            "en": "Organizers notified the police on Dec 7. Check the WhatsApp group for route changes.",
+            "ko": "12월 7일 경찰에 신고했습니다. 경로 변경은 WhatsApp 그룹 공지를 확인하세요."
           }
         }
       ],
@@ -3541,15 +3534,15 @@
             "ko": "알 수 없음(Threads 공개 게시물)"
           },
           "join": {
-            "zh": "出发前请留意公开公告；也可以加入下方的两个 Threads 筹备群聊了解进展",
-            "en": "Watch for a public announcement before going; you can also join the two Threads planning group chats below for updates",
-            "ko": "가기 전에 공개 공지를 확인하세요. 아래 두 개의 Threads 준비 그룹 채팅에 참여해 진행 상황을 알 수도 있습니다"
+            "zh": "在下方 Threads 群聊查看组织进展。",
+            "en": "Check the Threads group chats below for updates.",
+            "ko": "아래 Threads 그룹 채팅에서 준비 상황을 확인하세요."
           },
           "kind": "upcoming",
           "note": {
-            "zh": "活动目的：悼念梁先生，向其家人表达慰问与支持，反对针对亚裔的种族歧视和暴力。已有 Threads 公开帖子确认该活动（12月12日 13:00–18:00，Museumplein 19）。海牙、乌得勒支未找到已公布活动。",
-            "en": "Purpose: remember Jacky, express condolences and support to his family, and oppose racial discrimination and violence against Asians. Confirmed by a public Threads post (Dec 12, 13:00–18:00, Museumplein 19). No announced events found in The Hague or Utrecht.",
-            "ko": "목적: 재키를 기억하고, 유족에게 애도와 지지를 전하며, 아시아인에 대한 인종 차별과 폭력에 반대합니다. Threads 공개 게시물로 확인되었습니다(12월 12일 13:00–18:00, Museumplein 19). 헤이그, 위트레흐트에서는 발표된 행사를 찾지 못했습니다."
+            "zh": "已有 Threads 公开帖子确认活动。",
+            "en": "The event was confirmed in a public Threads post.",
+            "ko": "Threads 공개 게시물에서 행사가 확인됐습니다."
           }
         }
       ],
@@ -3926,9 +3919,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming",
           "note": {
@@ -4011,9 +4004,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         },
@@ -4044,9 +4037,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4111,9 +4104,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4191,9 +4184,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4258,9 +4251,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4325,9 +4318,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         },
@@ -4358,9 +4351,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4504,9 +4497,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4571,9 +4564,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4638,9 +4631,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4705,9 +4698,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4772,9 +4765,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4839,9 +4832,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4906,9 +4899,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -4985,9 +4978,9 @@
             "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -5655,9 +5648,9 @@
             "ko": "현지 아시아태평양계 커뮤니티(National Jacky Liang Day 참여 도시)"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming",
           "note": {
@@ -5727,9 +5720,9 @@
             "ko": "Asian American Alliance in South Jersey"
           },
           "join": {
-            "zh": "现场参加；出发前以当地主办方最新通知为准",
-            "en": "Attend in person; check the local organizer's latest notice before you go",
-            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
           },
           "kind": "upcoming"
         }
@@ -5752,1294 +5745,10 @@
     }
   ],
   "footer": {
-    "zh": "由 Grok Bot 于 2026年12月8日检索整理；活动信息会变化，以主办方最新公告为准。",
-    "en": "Compiled by Grok Bot on Dec 8, 2026. Event details change—follow the organizers' latest announcements.",
-    "ko": "Grok Bot이 2026년 12월 8일 조사·정리했습니다. 행사 정보는 바뀔 수 있으니 주최 측의 최신 공지를 확인하세요."
+    "zh": "初期资料由 Grok 辅助整理。",
+    "en": "The initial information was compiled with help from Grok.",
+    "ko": "초기 자료는 Grok의 도움을 받아 정리했습니다."
   },
-  "sections": [
-    {
-      "id": "offline",
-      "type": "flyers",
-      "heading": {
-        "zh": "无法到场也能做的事",
-        "en": "Can’t attend? Here’s what you can do",
-        "ko": "참석하지 못해도 할 수 있는 일"
-      },
-      "intro": {
-        "zh": "不在现场，也可以用这几种方式表达声援。",
-        "en": "If you can’t be at an event, there are still simple ways to show your support.",
-        "ko": "행사에 갈 수 없어도 연대를 표현할 수 있는 간단한 방법이 있습니다."
-      },
-      "items": [
-        {
-          "title": {
-            "zh": "传单是最小成本的社会行动单位！",
-            "en": "A flyer is the lowest-cost unit of social action!",
-            "ko": "전단은 가장 적은 비용으로 할 수 있는 사회적 행동입니다!"
-          },
-          "text": {
-            "zh": "如果你无法到现场，或已经迫不及待想做点什么。选择你所在的国家语言，打印这张传单，贴在你每天会去的地方 — 学校，健身房，街头，厕所！Stop Asian hate, 让更多人看到就是它的意义。",
-            "en": "Can’t make it in person, or just can’t wait to do something? Pick the language of your country, print this flyer, and put it up in the places you go every day — school, the gym, the street, the restroom! Stop Asian hate: letting more people see it is the whole point.",
-            "ko": "현장에 갈 수 없거나, 벌써 뭐라도 하고 싶어 못 기다리겠다면? 사는 나라의 언어를 골라 이 전단을 인쇄하고, 매일 가는 곳에 붙여 주세요 — 학교, 헬스장, 거리, 화장실! Stop Asian hate, 더 많은 사람이 보게 하는 것, 그것이 바로 전단의 의미입니다."
-          }
-        },
-        {
-          "title": {
-            "zh": "转发本网站",
-            "en": "Share this site",
-            "ko": "이 사이트 공유하기"
-          },
-          "text": {
-            "zh": "把本网站发给朋友、社群或群聊，方便他们查到离自己最近的悼念和声援活动：https://hayami1-tech.github.io/justice-for-jacky-toolkit/",
-            "en": "Send this site to friends, communities or group chats so they can find vigils and gatherings near them: https://hayami1-tech.github.io/justice-for-jacky-toolkit/",
-            "ko": "친구, 커뮤니티, 단체 채팅방에 이 사이트를 공유하면 가까운 추모·연대 행사를 쉽게 찾을 수 있습니다: https://hayami1-tech.github.io/justice-for-jacky-toolkit/"
-          }
-        },
-        {
-          "title": {
-            "zh": "捐款支持家属",
-            "en": "Donate to the family",
-            "ko": "유족을 위해 기부하기"
-          },
-          "text": {
-            "zh": "可以通过家属的 GoFundMe 捐款，用于家属旅费、基本生活开支和后续照护（详见下方“如何支持”）。",
-            "en": "You can donate through the family’s GoFundMe, which covers the family’s travel, basic living expenses and ongoing care (see “How to support” below).",
-            "ko": "유족의 GoFundMe로 기부할 수 있으며, 유족의 여행 경비, 기본 생활비, 이후 돌봄에 쓰입니다(아래 “지원 방법” 참고)."
-          },
-          "links": [
-            {
-              "title": "Help LIANG jiecai's Family After the Brutal Brooklyn Subway",
-              "site": "GoFundMe",
-              "href": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
-            }
-          ]
-        }
-      ],
-      "pdfLabel": {
-        "zh": "PDF（打印用）",
-        "en": "PDF (for printing)",
-        "ko": "PDF(인쇄용)"
-      },
-      "flyers": [
-        {
-          "code": "zh",
-          "name": "中文",
-          "pdf": "flyers/flyer_zh.pdf",
-          "png": "flyers/flyer_zh.png"
-        },
-        {
-          "code": "en",
-          "name": "English",
-          "pdf": "flyers/flyer_en.pdf",
-          "png": "flyers/flyer_en.png"
-        },
-        {
-          "code": "ja",
-          "name": "日本語",
-          "pdf": "flyers/flyer_ja.pdf",
-          "png": "flyers/flyer_ja.png"
-        },
-        {
-          "code": "ko",
-          "name": "한국어",
-          "pdf": "flyers/flyer_ko.pdf",
-          "png": "flyers/flyer_ko.png"
-        },
-        {
-          "code": "de",
-          "name": "Deutsch",
-          "pdf": "flyers/flyer_de.pdf",
-          "png": "flyers/flyer_de.png"
-        },
-        {
-          "code": "es",
-          "name": "Español",
-          "pdf": "flyers/flyer_es.pdf",
-          "png": "flyers/flyer_es.png"
-        },
-        {
-          "code": "pt",
-          "name": "Português",
-          "pdf": "flyers/flyer_pt.pdf",
-          "png": "flyers/flyer_pt.png"
-        },
-        {
-          "code": "it",
-          "name": "Italiano",
-          "pdf": "flyers/flyer_it.pdf",
-          "png": "flyers/flyer_it.png"
-        },
-        {
-          "code": "nl",
-          "name": "Nederlands",
-          "pdf": "flyers/flyer_nl.pdf",
-          "png": "flyers/flyer_nl.png"
-        },
-        {
-          "code": "fr",
-          "name": "Français",
-          "pdf": "flyers/flyer_fr.pdf",
-          "png": "flyers/flyer_fr.png"
-        }
-      ],
-      "printNote": {
-        "zh": "传单用 A4 纸黑白打印即可，上面的二维码链接到本网站。",
-        "en": "The flyer can be printed in black and white on A4 paper; the QR code on it links to this site.",
-        "ko": "전단은 A4 용지에 흑백으로 인쇄하면 되며, 전단의 QR 코드는 이 사이트로 연결됩니다."
-      },
-      "previewCaption": {
-        "zh": "中文传单示意",
-        "en": "Chinese flyer preview",
-        "ko": "중국어 전단 미리보기"
-      },
-      "langLabel": {
-        "zh": "选择语言下载（PDF）：",
-        "en": "Choose a language to download (PDF):",
-        "ko": "언어를 선택해 다운로드(PDF):"
-      }
-    },
-    {
-      "id": "events",
-      "heading": {
-        "zh": "关键事件",
-        "en": "Key events",
-        "ko": "주요 사건"
-      },
-      "type": "composite",
-      "intro": {
-        "zh": "按日期排列，每项都附来源；“待核实”表示只有单一或转述来源，“计划中”表示尚未发生。",
-        "en": "Listed by date, each with a source. “Unverified” means a single or relayed source; “Planned” means it has not happened yet.",
-        "ko": "날짜순이며 항목마다 출처가 있습니다. ‘확인 필요’는 단일·전언 출처, ‘예정’은 아직 일어나지 않은 일입니다."
-      },
-      "blocks": [
-        {
-          "type": "timeline",
-          "items": [
-            {
-              "date": {
-                "zh": "11月25日",
-                "en": "Nov 25",
-                "ko": "11월 25일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "遇袭",
-                "en": "The attack",
-                "ko": "피습"
-              },
-              "text": {
-                "zh": "梁杰财（42岁，厨师）下班乘 D 线地铁回家，在布鲁克林被一群少年围殴。AP、NBC 等多数媒体写 11月25日晚（感恩节前夜），GoFundMe 页面文字写 11月24日，以媒体为准。",
-                "en": "Liang Jie Cai (42, a chef) was beaten by a group of teenagers in Brooklyn while taking the D train home from work. Most outlets (AP, NBC and others) say the evening of Nov 25, the night before Thanksgiving; the GoFundMe text says Nov 24. We follow the news reports.",
-                "ko": "42세 요리사 량제차이(재키)는 퇴근길 D선 지하철을 타고 가던 중 브루클린에서 십대 무리에게 폭행당했습니다. AP, NBC 등 대부분의 매체는 11월 25일 저녁(추수감사절 전날)이라고 보도했고, GoFundMe 페이지에는 11월 24일로 적혀 있어 언론 보도를 따릅니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "Charges upgraded to murder",
-                    "en": "Charges upgraded to murder",
-                    "ko": "Charges upgraded to murder"
-                  },
-                  "site": "NBC News",
-                  "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-                },
-                {
-                  "title": {
-                    "zh": "Trump agrees to visas for family",
-                    "en": "Trump agrees to visas for family",
-                    "ko": "Trump agrees to visas for family"
-                  },
-                  "site": "NewsNation",
-                  "href": "https://www.newsnationnow.com/crime/jacky-liang-family-visas-nyc/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "11月30日",
-                "en": "Nov 30",
-                "ko": "11월 30일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "表亲发起 GoFundMe 募捐",
-                "en": "His cousin launches the GoFundMe",
-                "ko": "사촌이 GoFundMe 모금 개설"
-              },
-              "text": {
-                "zh": "死者的表亲发起募捐，用于家属赴美旅费、后事和基本生活开支。页面与澎湃新闻写 11月30日；GSM 的报道写 12月2日，这一处待核实。",
-                "en": "His cousin started the fundraiser to cover the family's travel to the US, funeral costs and basic living expenses. The page and The Paper say Nov 30; GSM says Dec 2 (unverified).",
-                "ko": "고인의 사촌이 유족의 방미 경비, 장례 비용, 기본 생활비를 위해 모금을 시작했습니다. 페이지와 澎湃新闻(The Paper)는 11월 30일, GSM은 12월 2일로 보도해 이 부분은 확인이 필요합니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "GoFundMe 募捐页",
-                    "en": "GoFundMe page",
-                    "ko": "GoFundMe 페이지"
-                  },
-                  "site": "GoFundMe",
-                  "href": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
-                },
-                {
-                  "title": {
-                    "zh": "王嘉尔刘亦菲等分别为梁杰财捐款",
-                    "en": "Jackson Wang and others donate (Chinese report)",
-                    "ko": "왕자얼 등 기부(중국어 보도)"
-                  },
-                  "site": {
-                    "zh": "澎湃新闻",
-                    "en": "The Paper",
-                    "ko": "澎湃新闻(The Paper)"
-                  },
-                  "href": "https://www.thepaper.cn/newsDetail_forward_34653880"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月4日",
-                "en": "Dec 4",
-                "ko": "12월 4일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "去世",
-                "en": "He dies",
-                "ko": "사망"
-              },
-              "text": {
-                "zh": "在 Maimonides 医院去世，法医裁定为他杀；家属决定捐献器官。",
-                "en": "He died at Maimonides hospital; the medical examiner ruled it a homicide, and the family decided to donate his organs.",
-                "ko": "마이모니데스 병원에서 사망했고 검시관은 타살로 판정했습니다. 유족은 장기 기증을 결정했습니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "Brooklyn chef beaten in subway assault dies",
-                    "en": "Brooklyn chef beaten in subway assault dies",
-                    "ko": "Brooklyn chef beaten in subway assault dies"
-                  },
-                  "site": "CBS New York",
-                  "href": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月5日",
-                "en": "Dec 5",
-                "ko": "12월 5일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "纽约、旧金山、芝加哥同日举行悼念与游行",
-                "en": "Marches and vigils in New York, San Francisco and Chicago",
-                "ko": "뉴욕·샌프란시스코·시카고에서 추모 행진과 집회"
-              },
-              "text": {
-                "zh": "纽约：从布鲁克林 Cadman Plaza 跨布鲁克林大桥游行至市政厅，NYPD 估计约 1 万人。旧金山：市政厅烛光悼念会，SF Chronicle 报道 50 多人。芝加哥：唐人街声援集会。",
-                "en": "New York: a march from Cadman Plaza in Brooklyn across the Brooklyn Bridge to City Hall; the NYPD estimated about 10,000 people. San Francisco: a candlelight vigil at City Hall, more than 50 people per the SF Chronicle. Chicago: a solidarity rally in Chinatown.",
-                "ko": "뉴욕: 브루클린 캐드먼 플라자에서 브루클린 브리지를 건너 시청까지 행진, NYPD 추산 약 1만 명. 샌프란시스코: 시청 촛불 추모회, SF Chronicle 기준 50여 명. 시카고: 차이나타운 연대 집회."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "New Yorkers march across Brooklyn Bridge",
-                    "en": "New Yorkers march across Brooklyn Bridge",
-                    "ko": "New Yorkers march across Brooklyn Bridge"
-                  },
-                  "site": "AP",
-                  "href": "https://apnews.com/article/liang-new-york-subway-death-rally-16a45ae71f458404233451efbe35f29b"
-                },
-                {
-                  "title": {
-                    "zh": "San Francisco honors NYC subway attack victim",
-                    "en": "San Francisco honors NYC subway attack victim",
-                    "ko": "San Francisco honors NYC subway attack victim"
-                  },
-                  "site": "SF Chronicle",
-                  "href": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php"
-                },
-                {
-                  "title": {
-                    "zh": "Rally held in Chicago's Chinatown",
-                    "en": "Rally held in Chicago's Chinatown",
-                    "ko": "Rally held in Chicago's Chinatown"
-                  },
-                  "site": "CBS Chicago",
-                  "href": "https://www.cbsnews.com/chicago/news/rally-chicago-chinatown-immigrant-chef-dies-nyc-subway-beating/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月6日（美东时间深夜）",
-                "en": "Dec 6 (late evening, US Eastern)",
-                "ko": "12월 6일(미 동부 시간 늦은 밤)"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "市长宣布特朗普同意给家属发签证",
-                "en": "Mayor says Trump agreed to grant visas to the family",
-                "ko": "시장, 트럼프가 유족 비자 발급에 동의했다고 발표"
-              },
-              "text": {
-                "zh": "纽约市长 Zohran Mamdani 在 X 上称，他致电特朗普后，总统同意向梁杰财的家人（含 11 岁的儿子）发放签证，家属赴美。",
-                "en": "New York Mayor Zohran Mamdani said on X that after a phone call, President Trump agreed to grant visas to Liang's family, including his 11-year-old son, so they can come to the US.",
-                "ko": "조란 맘다니 뉴욕시장은 X에서 트럼프 대통령과 통화한 뒤 11세 아들을 포함한 량제차이의 유족에게 비자를 발급하기로 동의했다고 밝혔습니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "Trump to grant visas to Brooklyn chef's family",
-                    "en": "Trump to grant visas to Brooklyn chef's family",
-                    "ko": "Trump to grant visas to Brooklyn chef's family"
-                  },
-                  "site": "USA Today",
-                  "href": "https://www.usatoday.com/story/news/crime/2026/12/07/brooklyn-chef-attack-victim-family-visas-trump/93125998007/"
-                },
-                {
-                  "title": {
-                    "zh": "Trump grants visas to family of Liang Jie Cai",
-                    "en": "Trump grants visas to family of Liang Jie Cai",
-                    "ko": "Trump grants visas to family of Liang Jie Cai"
-                  },
-                  "site": "The Hill",
-                  "href": "https://thehill.com/homenews/administration/6263424-trump-grants-visas-slain-chef-family/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月7日",
-                "en": "Dec 7",
-                "ko": "12월 7일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "大陪审团起诉 17 岁被告",
-                "en": "Grand jury indicts the 17-year-old",
-                "ko": "대배심, 17세 피고인 기소"
-              },
-              "text": {
-                "zh": "大陪审团以二级谋杀、一级过失杀人等罪起诉 17 岁被告，按成人审理；案发时 12 岁（现 13 岁）的男孩依法在家事法庭受审，不能按成人审理。布鲁克林检方称目前证据不足以按仇恨犯罪起诉。 同日，13 岁男孩在家事法庭被追加两项二级谋杀和一项一级过失杀人指控（按少年案件审理）。",
-                "en": "A grand jury indicted the 17-year-old on counts including second-degree murder and first-degree manslaughter, to be tried as an adult. The boy, 12 at the time (now 13), is handled in Family Court and cannot be tried as an adult. Brooklyn prosecutors say the evidence does not currently support a hate-crime charge. The same day, the 13-year-old was charged in Family Court with two counts of second-degree murder and one count of first-degree manslaughter (handled as a juvenile case).",
-                "ko": "대배심은 17세 피고인을 2급 살인, 1급 과실치사 등 혐의로 기소했으며 성인으로 재판받습니다. 사건 당시 12세(현재 13세)였던 소년은 법에 따라 가정법원에서 다뤄지며 성인으로 재판받을 수 없습니다. 브루클린 검찰은 현재 증거로는 증오범죄로 기소하기 어렵다고 밝혔습니다. 같은 날 13세 소년도 가정법원에서 2급 살인 2건과 1급 과실치사 1건으로 혐의가 추가됐습니다(소년 사건으로 처리)."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "17-year-old indicted on murder charges",
-                    "en": "17-year-old indicted on murder charges",
-                    "ko": "17-year-old indicted on murder charges"
-                  },
-                  "site": "AP",
-                  "href": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
-                },
-                {
-                  "title": {
-                    "zh": "Charges upgraded to murder",
-                    "en": "Charges upgraded to murder",
-                    "ko": "Charges upgraded to murder"
-                  },
-                  "site": "NBC News",
-                  "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-                },
-                {
-                  "title": {
-                    "zh": "NY Post：最年幼嫌疑人被正式控以谋杀",
-                    "en": "NY Post: youngest suspect officially charged with murder",
-                    "ko": "NY Post: 최연소 용의자 살인 혐의 정식 기소"
-                  },
-                  "site": "NY Post",
-                  "href": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月7日",
-                "en": "Dec 7",
-                "ko": "12월 7일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "中国外交部和驻纽约总领馆要求严惩凶手",
-                "en": "China's foreign ministry and New York consulate call for severe punishment",
-                "ko": "중국 외교부·뉴욕 총영사관, 가해자 엄벌 촉구"
-              },
-              "text": {
-                "zh": "中国驻纽约总领馆向美方提出交涉，要求依法公正处理此案、严惩凶手；外交部敦促美方采取切实措施，防止针对中国公民的歧视性暴力。",
-                "en": "China's consulate in New York made representations to US authorities, asking for a fair, lawful handling of the case and severe punishment; the foreign ministry urged the US to take concrete steps to prevent discriminatory violence against Chinese citizens.",
-                "ko": "중국 뉴욕 총영사관은 미국 당국에 교섭을 제기하며 공정하고 법에 따른 처리와 엄벌을 요구했고, 외교부는 중국 국민을 겨냥한 차별적 폭력을 막기 위한 실질적 조치를 촉구했습니다."
-              },
-              "links": [
-                {
-                  "title": "Beijing urges US to 'severely' punish killers of Chinese chef Jacky Liang",
-                  "site": "SCMP",
-                  "href": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang"
-                },
-                {
-                  "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef",
-                  "site": "Euronews",
-                  "href": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月7日夜–12月8日",
-                "en": "Night of Dec 7 – Dec 8",
-                "ko": "12월 7일 밤 – 12월 8일"
-              },
-              "status": "partial",
-              "title": {
-                "zh": "捐款榜首接连易主",
-                "en": "The top of the donor list changes hands",
-                "ko": "기부자 1위가 연달아 바뀜"
-              },
-              "text": {
-                "zh": "12月7日傍晚榜首是郑肯（Ken Jeong）1.5 万美元，随后殷若宁 5 万美元登顶；12月8日媒体称王嘉尔捐 10 万美元居首。榜单是动态的，以上都来自媒体转述。",
-                "en": "On the evening of Dec 7 the top gift was $15,000 from Ken Jeong, then Ruoning Yin's $50,000 took first place; on Dec 8 media said Jackson Wang gave $100,000 and now ranks first. The list changes constantly and all of this is relayed by media.",
-                "ko": "12월 7일 저녁에는 켄 정(Ken Jeong)의 1만 5천 달러가 1위였고, 이어 인뤄닝의 5만 달러가 1위에 올랐습니다. 12월 8일에는 왕자얼이 10만 달러를 기부해 1위라고 언론이 전했습니다. 순위는 계속 바뀌며 모두 언론 전언입니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "杨紫琼捐款 2.5 万美元，殷若宁 5 万美元居榜首",
-                    "en": "Michelle Yeoh gives $25,000; Ruoning Yin's $50,000 tops the list",
-                    "ko": "양쯔충 2.5만 달러 기부, 인뤄닝 5만 달러로 1위"
-                  },
-                  "site": "GSM",
-                  "href": "https://groupstarmedia.com/article/d20261207-liangyeoh1.html"
-                },
-                {
-                  "title": {
-                    "zh": "王嘉尔刘亦菲等分别为梁杰财捐款",
-                    "en": "Jackson Wang and others donate",
-                    "ko": "왕자얼 등 기부"
-                  },
-                  "site": {
-                    "zh": "澎湃新闻",
-                    "en": "The Paper",
-                    "ko": "澎湃新闻(The Paper)"
-                  },
-                  "href": "https://www.thepaper.cn/newsDetail_forward_34653880"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月8日",
-                "en": "Dec 8",
-                "ko": "12월 8일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "GoFundMe 突破 750 万美元",
-                "en": "GoFundMe tops $7.5 million",
-                "ko": "GoFundMe 750만 달러 돌파"
-              },
-              "text": {
-                "zh": "据 Yahoo News（美东时间 12月8日 10:59 更新），募捐已超过 750 万美元，来自 10.5 万多位捐款人（页面数字随时变化）。",
-                "en": "Per Yahoo News (updated Dec 8, 10:59 ET), the fundraiser has passed $7.5 million from more than 105,000 donors (the numbers change constantly).",
-                "ko": "Yahoo News(미 동부 시간 12월 8일 10:59 업데이트)에 따르면 모금액이 10.5만 명 이상의 기부자로부터 750만 달러를 넘었습니다(수치는 수시로 바뀝니다)."
-              },
-              "links": [
-                {
-                  "title": "GoFundMe for 'Jacky' Liang Jie Cai tops $7.5 million from 105,000 donors",
-                  "site": "Yahoo News",
-                  "href": "https://www.yahoo.com/news/us/article/gofundme-for-jacky-liang-jie-cai-chef-killed-in-nyc-subway-attack-tops-67-million-from-100000-donors-094211483.html"
-                },
-                {
-                  "title": {
-                    "zh": "GoFundMe 募捐页",
-                    "en": "GoFundMe page",
-                    "ko": "GoFundMe 페이지"
-                  },
-                  "site": "GoFundMe",
-                  "href": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月8日",
-                "en": "Dec 8",
-                "ko": "12월 8일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "NYPD 每天增派 100 名警力巡逻地铁",
-                "en": "NYPD adds 100 officers a day to subway patrols",
-                "ko": "NYPD, 지하철 순찰 인력 매일 100명 증원"
-              },
-              "text": {
-                "zh": "NYPD 称案发后每天在地铁增派 100 名警员；纽约州长宣布节假日期间国民警卫队重返地铁。",
-                "en": "The NYPD says it has added 100 officers a day in the transit system since the killing; the New York governor says the National Guard is returning to the subway through the holidays.",
-                "ko": "NYPD는 사건 이후 지하철에 매일 100명의 경찰을 추가 배치했다고 밝혔고, 뉴욕 주지사는 연휴 기간 주방위군을 지하철에 다시 투입한다고 발표했습니다."
-              },
-              "links": [
-                {
-                  "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
-                  "site": "ABC7 New York",
-                  "href": "https://abc7ny.com/story/jacky-liang-killing-nypd-deploying-100-more-officers-subway-beating-death/20131960/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月8日",
-                "en": "Dec 8",
-                "ko": "12월 8일"
-              },
-              "status": "partial",
-              "title": {
-                "zh": "Tony Moon 发帖表示可能赴纽约参加 12/12 集会",
-                "en": "Tony Moon says he may come to New York for the 12/12 rally",
-                "ko": "토니 문, 12/12 뉴욕 집회 참석 가능성 언급"
-              },
-              "text": {
-                "zh": "1992 年洛杉矶骚乱“屋顶上的韩国人”亲历者 Tony Moon 在 X 上问中文圈是否希望他去纽约集会讲几句，并请网友提供机票、住处和联络人；随后称“很有可能”12/12 到纽约。详见下方“Tony Moon”。他是否获主办方邀请或成行，待核实。 12月9日更新：协调人发帖称行程已敲定，他将在 12月12日新泽西 Princeton 集会上发言（见地图 Princeton）。",
-                "en": "Tony Moon, one of the “Rooftop Koreans” of the 1992 Los Angeles riots, asked Chinese-language X users whether they want him to speak at the New York rally and asked for a plane ticket, lodging and contacts; later he said there is a “high probability” he will be in New York on 12/12. See “Tony Moon” below. Whether organizers invited him or he goes is unverified. Update Dec 9: a coordinator posted that the trip is confirmed and he will speak at the Dec 12 rally in Princeton, NJ (see Princeton on the map).",
-                "ko": "1992년 LA 폭동 당시 ‘지붕 위의 한국인’ 중 한 명인 토니 문(Tony Moon)은 X에서 중국어권 이용자들에게 뉴욕 집회에서 발언해 주길 원하는지 묻고 항공권, 숙소, 연락처를 요청했으며, 이후 12/12 뉴욕에 갈 가능성이 “높다”고 밝혔습니다. 아래 ‘Tony Moon’ 참고. 주최 측 초청 여부와 실제 참석은 확인이 필요합니다. 12월 9일 업데이트: 코디네이터가 일정이 확정됐으며 12월 12일 뉴저지 프린스턴 집회에서 발언한다고 게시했습니다(지도의 프린스턴 참조)."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "X 原帖",
-                    "en": "X post",
-                    "ko": "X 원문"
-                  },
-                  "site": {
-                    "zh": "X · 本人帖子",
-                    "en": "X · his own post",
-                    "ko": "X · 본인 게시물"
-                  },
-                  "href": "https://x.com/RoofKorean7/status/2130099341440516232"
-                },
-                {
-                  "title": {
-                    "zh": "1992 年屋顶上的韩国人亲历者，计划赴纽约声援梁杰财",
-                    "en": "Rooftop Koreans witness plans to go to New York (Chinese report)",
-                    "ko": "지붕 위의 한국인 당사자, 뉴욕행 계획(중국어 보도)"
-                  },
-                  "site": {
-                    "zh": "新浪新闻 · RT",
-                    "en": "Sina News · RT",
-                    "ko": "Sina News · RT"
-                  },
-                  "href": "https://www.sina.cn/news/detail/5373912317953654.html"
-                },
-                {
-                  "title": {
-                    "zh": "协调人帖子：行程敲定",
-                    "en": "Coordinator's post: trip confirmed",
-                    "ko": "코디네이터 게시물: 일정 확정"
-                  },
-                  "site": {
-                    "zh": "X 原帖",
-                    "en": "X post",
-                    "ko": "X 원문"
-                  },
-                  "href": "https://x.com/michelle_z21331/status/2130506578780438674"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月8日",
-                "en": "Dec 8",
-                "ko": "12월 8일"
-              },
-              "status": "ok",
-              "title": {
-                "zh": "美国众议院为梁杰财默哀",
-                "en": "US House holds a moment of silence",
-                "ko": "미 하원, 재키 량 묵념"
-              },
-              "text": {
-                "zh": "国会亚太裔党团（CAPAC）主席带领众议院两党议员起立默哀，悼念梁杰财。",
-                "en": "The chair of the Congressional Asian Pacific American Caucus (CAPAC) led a bipartisan moment of silence in the House for Jacky Liang.",
-                "ko": "의회 아시아태평양계 코커스(CAPAC) 의장이 하원에서 재키 량을 위한 초당적 묵념을 이끌었습니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "CAPAC 新闻稿",
-                    "en": "CAPAC press release",
-                    "ko": "CAPAC 보도자료"
-                  },
-                  "site": "CAPAC",
-                  "href": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang"
-                },
-                {
-                  "title": {
-                    "zh": "澎湃新闻视频",
-                    "en": "The Paper video",
-                    "ko": "펑파이 영상"
-                  },
-                  "site": {
-                    "zh": "澎湃新闻",
-                    "en": "The Paper",
-                    "ko": "펑파이"
-                  },
-                  "href": "https://www.thepaper.cn/newsDetail_forward_34658830"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月12日",
-                "en": "Dec 12",
-                "ko": "12월 12일"
-              },
-              "status": "plan",
-              "title": {
-                "zh": "National Jacky Liang Day：美国多城集会",
-                "en": "National Jacky Liang Day: rallies in many US cities",
-                "ko": "National Jacky Liang Day: 미국 여러 도시 집회"
-              },
-              "text": {
-                "zh": "美国华人联盟 UCA 发起，海报列出多个城市，部分城市的地点时间尚未公布，见上方地图。",
-                "en": "Initiated by UCA; the poster lists many cities, and some places and times have not been announced yet—see the map above.",
-                "ko": "UCA 주도로 포스터에 여러 도시가 올라 있으며 일부 도시의 장소와 시간은 아직 공개되지 않았습니다. 위 지도를 참고하세요."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "UCA 官方海报：城市列表",
-                    "en": "Official UCA poster: city list",
-                    "ko": "UCA 공식 포스터: 도시 목록"
-                  },
-                  "site": {
-                    "zh": "X · UCA 官方账号",
-                    "en": "X · official UCA account",
-                    "ko": "X · UCA 공식 계정"
-                  },
-                  "href": "https://x.com/ucasocial/status/2130011776079282238"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月13日",
-                "en": "Dec 13",
-                "ko": "12월 13일"
-              },
-              "status": "plan",
-              "title": {
-                "zh": "伦敦和平悼念游行",
-                "en": "London peaceful memorial march",
-                "ko": "런던 평화 추모 행진"
-              },
-              "text": {
-                "zh": "发起人已向警方报备，路线可能变更，以 WhatsApp 群内通知为准。",
-                "en": "The organizer has notified the police; the route may change, so follow notices in the WhatsApp group.",
-                "ko": "발의자가 경찰에 신고했으며 경로는 바뀔 수 있으니 WhatsApp 그룹 공지를 확인하세요."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "倫敦擬12月13日辦聲援遊行",
-                    "en": "London plans a solidarity march on Dec 13 (Chinese report)",
-                    "ko": "런던 12월 13일 연대 행진 계획(중국어 보도)"
-                  },
-                  "site": "livinintheuk",
-                  "href": "https://livinintheuk.com/archives/19160/london-chinatown-jacky-liang-solidarity-march/"
-                }
-              ]
-            },
-            {
-              "date": {
-                "zh": "12月14日",
-                "en": "Dec 14",
-                "ko": "12월 14일"
-              },
-              "status": "plan",
-              "title": {
-                "zh": "17 岁被告提审",
-                "en": "Arraignment of the 17-year-old",
-                "ko": "17세 피고인 기소 인부 절차"
-              },
-              "text": {
-                "zh": "按 NBC 等报道，提审定于 12月14日，检方希望案件留在成人法庭；具体时间可能调整。",
-                "en": "Per NBC and others, the arraignment is set for Dec 14, and prosecutors want the case to stay in adult court; the exact schedule may change.",
-                "ko": "NBC 등에 따르면 12월 14일에 기소 인부 절차가 열릴 예정이며 검찰은 사건을 성인 법원에 두기를 원합니다. 일정은 바뀔 수 있습니다."
-              },
-              "links": [
-                {
-                  "title": {
-                    "zh": "Charges upgraded to murder",
-                    "en": "Charges upgraded to murder",
-                    "ko": "Charges upgraded to murder"
-                  },
-                  "site": "NBC News",
-                  "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "props",
-          "heading": {
-            "zh": "Tony Moon：想赴美参加游行",
-            "en": "Tony Moon: wants to travel to the US for the marches",
-            "ko": "Tony Moon: 미국 행진 참석 희망"
-          },
-          "props": [
-            [
-              {
-                "zh": "他是谁",
-                "en": "Who he is",
-                "ko": "누구인가"
-              },
-              {
-                "zh": "Tony Moon，《Rooftop Korean: Memoir of the 1992 LA Riots》一书作者，1992 年洛杉矶骚乱“屋顶上的韩国人”的亲历者之一。来源称他是亲历者 / 参与者之一，不是发起人。",
-                "en": "Tony Moon, author of “Rooftop Korean: Memoir of the 1992 LA Riots” and one of the people who took part in the “Rooftop Koreans” episode of the 1992 Los Angeles riots. Sources describe him as one of the people who were there, not as a founder.",
-                "ko": "토니 문(Tony Moon)은 《Rooftop Korean: Memoir of the 1992 LA Riots》의 저자이며 1992년 LA 폭동 당시 ‘지붕 위의 한국인’에 참여한 당사자 중 한 명입니다. 출처는 그를 창시자가 아닌 당사자·참여자 중 한 명으로 설명합니다."
-              }
-            ],
-            [
-              {
-                "zh": "“大屋顶运动”指什么",
-                "en": "What “大屋顶运动” refers to",
-                "ko": "“大屋顶运动”이 가리키는 것"
-              },
-              {
-                "zh": "这个说法应指“屋顶上的韩国人”（Rooftop Koreans）：1992 年洛杉矶骚乱期间，警方撤离后部分韩裔商户登上屋顶守护店铺和社区。它是一段历史事件，不是有发起人的组织化运动。",
-                "en": "This appears to mean the “Rooftop Koreans”: during the 1992 Los Angeles riots, with police absent, some Korean American shop owners climbed onto rooftops to guard their stores and neighborhood. It is a historical episode, not an organized movement with founders.",
-                "ko": "‘지붕 위의 한국인(Rooftop Koreans)’을 뜻하는 것으로 보입니다. 1992년 LA 폭동 때 경찰이 철수한 뒤 일부 한인 상점 주인이 지붕에 올라 가게와 지역을 지켰습니다. 창시자가 있는 조직적 운동이 아니라 역사적 사건입니다."
-              }
-            ],
-            [
-              {
-                "zh": "他在 X 上说了什么（12月8日）",
-                "en": "What he posted on X (Dec 8)",
-                "ko": "X에 올린 내용(12월 8일)"
-              },
-              {
-                "zh": "柏林时间约 01:37：问中文圈是否希望他去纽约参加 12/12 集会讲几句，“请给我机票、住处和有意思的朋友”。随后表示钱不是问题，需要的是和主办方的联络；有年轻人会帮忙协调；并说很有可能 12/12 在纽约。",
-                "en": "At about 01:37 Berlin time: asked Chinese-language users whether they want him at the 12/12 New York rally to say a few words—“send me a plane ticket, a place to stay and cool people to hang out with.” He then said money is not the issue, what he needs is contact with the organizers, that young supporters would help coordinate, and that there is a high probability he will be in New York on 12/12.",
-                "ko": "베를린 시간 약 01:37: 중국어권 이용자들에게 12/12 뉴욕 집회에서 몇 마디 해 주길 원하는지 물으며 “항공권, 숙소, 멋진 사람들을 보내 달라”고 했습니다. 이후 돈은 문제가 아니며 필요한 것은 주최 측과의 연락이라고 했고, 젊은 지지자들이 조율을 도울 것이며 12/12 뉴욕에 있을 가능성이 높다고 말했습니다."
-              }
-            ],
-            [
-              {
-                "zh": "集资 / 赞助",
-                "en": "Fundraising / sponsorship",
-                "ko": "모금 / 후원"
-              },
-              {
-                "zh": "没有找到他本人发起的众筹页面。有网友在评论里公开表示愿意出机票和酒店，也有中文网友倡议大家一起出钱。是否已有人赞助、是否有专门的筹款渠道：待核实。",
-                "en": "I found no crowdfunding page started by him. Commenters publicly offered to pay for his flight and hotel, and some Chinese-language users suggested chipping in together. Whether anyone has actually paid, or whether any dedicated fundraising channel exists, is unverified.",
-                "ko": "본인이 개설한 크라우드펀딩 페이지는 찾지 못했습니다. 댓글에서 항공권과 호텔을 내겠다는 이용자가 있었고 중국어권에서는 함께 모금하자는 제안도 나왔습니다. 실제 후원 여부와 별도 모금 채널은 확인이 필요합니다."
-              }
-            ],
-            [
-              {
-                "zh": "是否成行",
-                "en": "Whether he goes",
-                "ko": "참석 여부"
-              },
-              {
-                "zh": "据协调人 12月9日发帖，行程已敲定：12月12日他将在新泽西 Princeton 集会上发言（具体时间两份来源不一致，见地图）。",
-                "en": "Per a coordinator's post on Dec 9, the trip is confirmed: he will speak at the Dec 12 rally in Princeton, NJ (the two sources give different times; see the map).",
-                "ko": "코디네이터의 12월 9일 게시물에 따르면 일정이 확정됐습니다: 12월 12일 뉴저지 프린스턴 집회에서 발언(두 출처의 시간이 달라 지도 참조)."
-              }
-            ],
-            [
-              {
-                "zh": "提醒",
-                "en": "Caution",
-                "ko": "유의"
-              },
-              {
-                "zh": "他在 X 和节目中的其他言论（例如关于种族与犯罪的说法）有争议，本页只记录与本案相关的行程意向，不代表认可。",
-                "en": "His other public statements on X and in interviews (for example about race and crime) are contested. This page only records his stated travel plans related to this case and does not endorse his views.",
-                "ko": "X와 방송에서의 다른 발언(예: 인종과 범죄에 관한 주장)은 논란이 있습니다. 이 페이지는 이 사건과 관련된 방문 의사만 기록하며 그의 견해를 지지하지 않습니다."
-              }
-            ]
-          ],
-          "links": [
-            {
-              "title": {
-                "zh": "他的 X 帖子（12/12 集会）",
-                "en": "His X post about the 12/12 rally",
-                "ko": "12/12 집회 관련 X 게시물"
-              },
-              "site": {
-                "zh": "X 原帖",
-                "en": "X post",
-                "ko": "X 원문"
-              },
-              "href": "https://x.com/RoofKorean7/status/2130099341440516232"
-            },
-            {
-              "title": {
-                "zh": "亲历者计划赴纽约声援梁杰财",
-                "en": "Witness plans to go to New York (Chinese report)",
-                "ko": "당사자, 뉴욕행 계획(중국어 보도)"
-              },
-              "site": {
-                "zh": "新浪新闻 · RT",
-                "en": "Sina News · RT",
-                "ko": "Sina News · RT"
-              },
-              "href": "https://www.sina.cn/news/detail/5373912317953654.html"
-            },
-            {
-              "title": {
-                "zh": "屋顶韩国人 Tony Moon 声援梁杰财",
-                "en": "Rooftop Korean Tony Moon voices support (Chinese report)",
-                "ko": "Tony Moon 지지 표명(중국어 보도)"
-              },
-              "site": {
-                "zh": "新浪看点",
-                "en": "Sina Kandian",
-                "ko": "Sina Kandian"
-              },
-              "href": "https://kandian.sina.com.cn/article_7879923942_m1d5ae18e603302i8rj.html?from=news"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "languages",
-      "heading": {
-        "zh": "各语言讨论热点",
-        "en": "Discussion hotspots by language",
-        "ko": "언어별 논의 핫스팟"
-      },
-      "type": "languages",
-      "caption": {
-        "zh": "来自 12月8日登录状态下对 Threads 中文、英文、韩文内容的检索。",
-        "en": "From Threads searches in Chinese, English and Korean on Dec 8 in a logged-in session.",
-        "ko": "12월 8일 로그인 상태에서 Threads의 중국어, 영어, 한국어 콘텐츠를 검색한 결과입니다."
-      },
-      "groups": [
-        {
-          "heading": {
-            "zh": "中文 · Chinese",
-            "en": "Chinese · 中文",
-            "ko": "중국어 · Chinese"
-          },
-          "props": [
-            [
-              {
-                "zh": "拼写",
-                "en": "Spellings",
-                "ko": "표기"
-              },
-              {
-                "zh": "梁杰财 / 梁杰才（另有繁体 梁傑財）",
-                "en": "梁杰财 / 梁杰才 (also traditional 梁傑財)",
-                "ko": "梁杰财 / 梁杰才(번체 梁傑財도 있음)"
-              }
-            ],
-            [
-              {
-                "zh": "讨论主题",
-                "en": "Topics",
-                "ko": "논의 주제"
-              },
-              {
-                "zh": "海外华人的投票与政治话语权；批评沉默的名人；中国大陆关于“为何没有游行”和使馆表态的争论；呼吁组织不依赖“模范少数族裔”叙事的游行；悼念（他生前寄钱给母亲和 11 岁的儿子）",
-                "en": "Overseas Chinese voting and political voice; criticism of silent celebrities; debate in mainland China over “why is there no march” and the embassy's statement; calls for a march that does not lean on the “model minority” narrative; mourning (he sent money to his mother and 11-year-old son)",
-                "ko": "해외 화교의 투표와 정치적 발언권; 침묵하는 유명인 비판; 중국 본토의 “왜 행진이 없나”와 대사관 입장 논쟁; ‘모범 소수민족’ 서사에 기대지 않는 행진 촉구; 추모(그는 어머니와 11세 아들에게 송금해 왔음)"
-              }
-            ]
-          ],
-          "links": [
-            {
-              "title": {
-                "zh": "海外亚裔与政治话语权的讨论",
-                "en": "Discussion on overseas Asians and political voice",
-                "ko": "해외 아시아계와 정치적 발언권 논의"
-              },
-              "site": {
-                "zh": "Threads 原帖",
-                "en": "Threads post",
-                "ko": "Threads 원문"
-              },
-              "href": "https://www.threads.com/@victoriawu2019/post/Dgr247RCC0k"
-            },
-            {
-              "title": {
-                "zh": "呼吁不把自己包装成模范少数族裔的游行",
-                "en": "A call for a march that doesn't present itself as a model minority",
-                "ko": "모범 소수민족으로 포장하지 않는 행진 촉구"
-              },
-              "site": {
-                "zh": "Threads 原帖",
-                "en": "Threads post",
-                "ko": "Threads 원문"
-              },
-              "href": "https://www.threads.com/@3001.zhong/post/Dgr3HE1FnRH"
-            }
-          ]
-        },
-        {
-          "heading": {
-            "zh": "英文 · English",
-            "en": "English · 英文",
-            "ko": "영어 · English"
-          },
-          "props": [
-            [
-              {
-                "zh": "标签",
-                "en": "Hashtags",
-                "ko": "해시태그"
-              },
-              "#JusticeForJacky · #JusticeForJackyLiang · #StopAsianHate · #RememberingJackyLiang"
-            ],
-            [
-              {
-                "zh": "讨论主题",
-                "en": "Topics",
-                "ko": "논의 주제"
-              },
-              {
-                "zh": "GoFundMe 捐款；案发时 12 岁的嫌疑人是否按成人审理；地铁安全；政治责任的争论；对“抗议者在哪里”的反驳",
-                "en": "GoFundMe donations; whether the suspect, 12 at the time, should be tried as an adult; subway safety; arguments over political responsibility; rebuttals to “where are the protesters?”",
-                "ko": "GoFundMe 기부; 사건 당시 12세였던 용의자의 성인 재판 여부; 지하철 안전; 정치적 책임 논쟁; “시위대는 어디 있나”에 대한 반박"
-              }
-            ]
-          ],
-          "links": [
-            {
-              "title": "He Was Just Trying to Go Home · Remembering Jacky Liang",
-              "site": {
-                "zh": "Threads 原帖",
-                "en": "Threads post",
-                "ko": "Threads 원문"
-              },
-              "href": "https://www.threads.com/@stephie.show/post/Dgq8sAnkpSp"
-            },
-            {
-              "title": {
-                "zh": "呼吁 12/12 在身边的城市参加集会（attend a rally near you）",
-                "en": "A call to attend a rally in a city near you on 12/12",
-                "ko": "12/12 가까운 도시의 집회 참석 촉구(attend a rally near you)"
-              },
-              "site": {
-                "zh": "Threads 原帖",
-                "en": "Threads post",
-                "ko": "Threads 원문"
-              },
-              "href": "https://www.threads.com/@ddeleon08/post/Dgr3ChYoJ4K"
-            }
-          ]
-        },
-        {
-          "heading": {
-            "zh": "韩文 · 한국어",
-            "en": "Korean · 한국어",
-            "ko": "한국어 · 한국어"
-          },
-          "props": [
-            [
-              {
-                "zh": "标签",
-                "en": "Hashtags",
-                "ko": "해시태그"
-              },
-              {
-                "zh": "#StopAsianHate（仅此一个常见标签）",
-                "en": "#StopAsianHate (the only common tag)",
-                "ko": "#StopAsianHate(흔한 태그는 이것뿐)"
-              }
-            ],
-            [
-              {
-                "zh": "讨论主题",
-                "en": "Topics",
-                "ko": "논의 주제"
-              },
-              {
-                "zh": "几乎没有线下活动；线上以祈祷和声援为主，并讨论模范少数族裔叙事与正当防卫",
-                "en": "Almost no offline events; online it is mostly prayers and support, plus discussion of the model-minority narrative and self-defense",
-                "ko": "오프라인 행사는 거의 없음; 온라인에서는 기도와 응원이 중심이며 모범 소수민족 서사와 정당방위도 논의"
-              }
-            ]
-          ],
-          "links": [
-            {
-              "title": {
-                "zh": "韩文声援帖",
-                "en": "Korean-language support post",
-                "ko": "한국어 응원 게시물"
-              },
-              "site": {
-                "zh": "Threads 原帖",
-                "en": "Threads post",
-                "ko": "Threads 원문"
-              },
-              "href": "https://www.threads.com/@starlit_hwan/post/DgrzBQfI_66"
-            }
-          ]
-        }
-      ],
-      "note": {
-        "zh": "提醒：网上也有归咎受害者的内容在流传，建议不要互动或转发扩散。",
-        "en": "Reminder: some content blaming the victim is circulating online; please do not engage with it or share it.",
-        "ko": "주의: 온라인에는 피해자를 탓하는 글도 돌고 있으니 반응하거나 퍼뜨리지 마세요."
-      }
-    },
-    {
-      "id": "howto",
-      "heading": {
-        "zh": "如何参加 / 如何在当地发起",
-        "en": "How to join / start something locally",
-        "ko": "참여 방법 / 지역에서 시작하는 방법"
-      },
-      "type": "bullets",
-      "items": [
-        {
-          "zh": "美国：12月12日（六）是美国华人联盟 UCA 发起的 National Jacky Liang Day，未公布地点的城市可联系 UCA（info@ucausa.org，304-362-9935）或关注当地侨团。",
-          "en": "US: Saturday Dec 12 is National Jacky Liang Day, initiated by UCA. For cities without a published venue, contact UCA (info@ucausa.org, 304-362-9935) or follow local community groups.",
-          "ko": "미국: 12월 12일(토)은 UCA가 주도하는 National Jacky Liang Day입니다. 장소가 공개되지 않은 도시는 UCA(info@ucausa.org, 304-362-9935)에 문의하거나 지역 단체를 확인하세요."
-        },
-        {
-          "zh": "伦敦：加入发起人公开的 WhatsApp 群，获取更新、报名或做志愿者。",
-          "en": "London: join the organizer's public WhatsApp group for updates, sign-up or volunteering.",
-          "ko": "런던: 발의자가 공개한 WhatsApp 그룹에 가입해 업데이트, 신청, 자원봉사 정보를 받으세요."
-        },
-        {
-          "zh": "温哥华：扫描海报上的 WhatsApp 群二维码。",
-          "en": "Vancouver: scan the WhatsApp group QR code on the poster.",
-          "ko": "밴쿠버: 포스터의 WhatsApp 그룹 QR 코드를 스캔하세요."
-        },
-        {
-          "zh": "阿姆斯特丹：加入阿姆斯特丹条目里的两个 Threads 群聊，找共同组织者。",
-          "en": "Amsterdam: join the two Threads group chats listed under Amsterdam to find co-organizers.",
-          "ko": "암스테르담: 암스테르담 항목의 두 Threads 그룹 채팅에 참여해 공동 주최자를 찾으세요."
-        },
-        {
-          "zh": "巴黎：在巴黎 Threads 原帖下回复，关注后续更新。",
-          "en": "Paris: reply under the Paris Threads posts and follow for updates.",
-          "ko": "파리: 파리 Threads 원문에 댓글을 남기고 이후 소식을 확인하세요."
-        },
-        {
-          "zh": "法国、德国、荷兰发起游行或集会需要提前向当地警方或市政府申报。巴黎发起人已提交申请等批准；柏林有网友表示可以帮忙向警方申请小型集会。",
-          "en": "In France, Germany and the Netherlands a march or rally must be notified to the local police or city in advance. The Paris organizer has filed and is awaiting approval; in Berlin someone offered to help apply for a small gathering.",
-          "ko": "프랑스, 독일, 네덜란드에서는 행진이나 집회를 사전에 현지 경찰이나 시청에 신고해야 합니다. 파리 발의자는 신고 후 승인을 기다리는 중이고, 베를린에서는 소규모 집회 신고를 돕겠다는 이용자가 있습니다."
-        }
-      ]
-    },
-    {
-      "id": "instagram",
-      "heading": {
-        "zh": "Instagram 渠道（公开话题页）",
-        "en": "Instagram channels (public hashtag pages)",
-        "ko": "Instagram 채널(공개 해시태그 페이지)"
-      },
-      "type": "links",
-      "text": {
-        "zh": "12月8日查看了 Instagram 话题页 #justiceforjacky 和 #wearejacky，内容主要是纽约 12月5日的游行、捐款和悼念，没有看到欧洲新活动的发布。",
-        "en": "On Dec 8 I checked the Instagram hashtag pages #justiceforjacky and #wearejacky: the content is mostly the Dec 5 New York march, fundraising and mourning, with no new European events announced.",
-        "ko": "12월 8일 Instagram 해시태그 페이지 #justiceforjacky, #wearejacky를 확인했습니다. 내용은 주로 12월 5일 뉴욕 행진, 모금, 추모이며 유럽의 새 행사 공지는 없었습니다."
-      },
-      "links": [
-        {
-          "title": {
-            "zh": "#justiceforjacky 话题页",
-            "en": "#justiceforjacky hashtag page",
-            "ko": "#justiceforjacky 해시태그 페이지"
-          },
-          "site": "Instagram",
-          "href": "https://www.instagram.com/explore/tags/justiceforjacky/"
-        },
-        {
-          "title": {
-            "zh": "#wearejacky 话题页",
-            "en": "#wearejacky hashtag page",
-            "ko": "#wearejacky 해시태그 페이지"
-          },
-          "site": "Instagram",
-          "href": "https://www.instagram.com/explore/tags/wearejacky/"
-        }
-      ]
-    },
-    {
-      "id": "support",
-      "heading": {
-        "zh": "如何支持",
-        "en": "How to support",
-        "ko": "지원 방법"
-      },
-      "type": "bullets",
-      "items": [
-        {
-          "zh": "捐款：家属的 GoFundMe 由死者的表亲发起，用于家属旅费、基本生活开支和后续照护。据 Yahoo News 12月8日报道，已超过 750 万美元、来自 10.5 万多位捐款人。",
-          "en": "Donate: the family's GoFundMe was started by his cousin, for the family's travel, basic living expenses and ongoing care. Per Yahoo News on Dec 8, it has passed $7.5 million from more than 105,000 donors.",
-          "ko": "기부: 유족의 GoFundMe는 고인의 사촌이 개설했으며 유족의 여행 경비, 기본 생활비, 이후 돌봄에 쓰입니다. Yahoo News 12월 8일 보도에 따르면 10.5만 명 이상의 기부자로부터 750만 달러를 넘었습니다."
-        },
-        {
-          "zh": "参加当地活动：见上方地球和活动列表；12月12日（六）是 UCA 发起的 National Jacky Liang Day。",
-          "en": "Join a local event: see the globe and event list above; Sat Dec 12 is National Jacky Liang Day, initiated by UCA.",
-          "ko": "지역 행사 참여: 위 지구본과 행사 목록을 보세요. 12월 12일(토)은 UCA가 주도하는 National Jacky Liang Day입니다."
-        }
-      ],
-      "links": [
-        {
-          "title": "Help LIANG jiecai's Family After the Brutal Brooklyn Subway",
-          "site": "GoFundMe",
-          "href": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
-        }
-      ]
-    },
-    {
-      "id": "case",
-      "heading": {
-        "zh": "案件背景",
-        "en": "Case background",
-        "ko": "사건 배경"
-      },
-      "type": "props",
-      "props": [
-        [
-          {
-            "zh": "遇害者",
-            "en": "Victim",
-            "ko": "피해자"
-          },
-          {
-            "zh": "梁杰财（Liang Jie Cai，英文名 Jacky；中文报道也写作梁杰才、梁傑財），42岁，广东籍移民，2022年赴美，布鲁克林一家粤菜馆的厨师",
-            "en": "Liang Jie Cai (known as Jacky; Chinese reports also write 梁杰才 or 梁傑財), 42, an immigrant from Guangdong who came to the US in 2022 and worked as a chef at a Cantonese restaurant in Brooklyn",
-            "ko": "량제차이(Liang Jie Cai, 영어 이름 Jacky; 중국어 보도에서는 梁杰才, 梁傑財로도 표기), 42세, 광둥성 출신 이민자, 2022년 도미, 브루클린 광둥 음식점 요리사"
-          }
-        ],
-        [
-          {
-            "zh": "事发",
-            "en": "What happened",
-            "ko": "사건 경위"
-          },
-          {
-            "zh": "2026年11月25日晚（感恩节前夜）下班途中，在布鲁克林 D 线列车上及 Fort Hamilton Parkway 站月台遭三名未成年人殴打",
-            "en": "On the evening of Nov 25, 2026 (the night before Thanksgiving), on his way home from work, he was beaten by three minors on a D train and on the platform at Fort Hamilton Parkway in Brooklyn",
-            "ko": "2026년 11월 25일 저녁(추수감사절 전날) 퇴근길에 브루클린 D선 열차 안과 Fort Hamilton Parkway역 승강장에서 미성년자 3명에게 폭행당함"
-          }
-        ],
-        [
-          {
-            "zh": "去世",
-            "en": "Death",
-            "ko": "사망"
-          },
-          {
-            "zh": "12月4日在 Maimonides 医院去世，法医裁定为他杀；家属决定捐献器官",
-            "en": "He died at Maimonides hospital on Dec 4; the medical examiner ruled it a homicide, and the family decided to donate his organs",
-            "ko": "12월 4일 마이모니데스 병원에서 사망, 검시관은 타살로 판정, 유족은 장기 기증 결정"
-          }
-        ],
-        [
-          {
-            "zh": "司法进展",
-            "en": "Legal progress",
-            "ko": "사법 절차"
-          },
-          {
-            "zh": "12月7日大陪审团以二级谋杀、一级过失杀人等罪起诉 17 岁被告，按成人审理，提审定于 12月14日，检方希望案件留在成人法庭。案发时 12 岁（现已 13 岁）的男孩在家事法庭被控两项二级谋杀等罪，因案发时 12 岁，依法在家事法庭审理，不能按成人审理。15 岁女孩据 Gothamist 报道被控恐吓、企图伤害和逃票等罪。（AP、NBC News、Gothamist）",
-            "en": "On Dec 7 a grand jury indicted the 17-year-old on counts including second-degree murder and first-degree manslaughter, to be tried as an adult; the arraignment is set for Dec 14 and prosecutors want the case to stay in adult court. The boy, 12 at the time (now 13), is charged in Family Court with two counts of second-degree murder among others; because he was 12, he is handled in Family Court and cannot be tried as an adult. A 15-year-old girl is charged with menacing, attempted assault and fare evasion, among others, per Gothamist. (AP, NBC News, Gothamist)",
-            "ko": "12월 7일 대배심은 17세 피고인을 2급 살인, 1급 과실치사 등으로 기소했고 성인으로 재판받으며 기소 인부 절차는 12월 14일, 검찰은 사건을 성인 법원에 두기를 원합니다. 사건 당시 12세(현재 13세)였던 소년은 가정법원에서 2급 살인 2건 등으로 기소됐으며, 12세였기 때문에 법에 따라 가정법원에서 다뤄지고 성인으로 재판받을 수 없습니다. 15세 소녀는 Gothamist 보도에 따르면 협박, 폭행 미수, 무임승차 등으로 기소됐습니다.(AP, NBC News, Gothamist)"
-          }
-        ],
-        [
-          {
-            "zh": "是否仇恨犯罪",
-            "en": "Hate crime?",
-            "ko": "증오범죄 여부"
-          },
-          {
-            "zh": "布鲁克林检方称目前证据不足以按仇恨犯罪起诉；多名民选官员和社区团体要求调查",
-            "en": "Brooklyn prosecutors say the evidence does not currently support a hate-crime charge; several elected officials and community groups are calling for an investigation",
-            "ko": "브루클린 검찰은 현재 증거로는 증오범죄 기소가 어렵다고 밝혔고, 여러 선출직 공직자와 지역 단체가 조사를 요구하고 있음"
-          }
-        ],
-        [
-          {
-            "zh": "常见标签",
-            "en": "Common hashtags",
-            "ko": "주요 해시태그"
-          },
-          "#JusticeForJacky · #JusticeForJackyLiang · #StopAsianHate · #AsianLivesMatter · We are Jacky · National Jacky Liang Day"
-        ]
-      ],
-      "links": [
-        {
-          "title": "17-year-old indicted on murder charges",
-          "site": "AP",
-          "href": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
-        },
-        {
-          "title": "Charges upgraded to murder",
-          "site": "NBC News",
-          "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-        },
-        {
-          "title": "What we know about the subway killing of Jacky Liang",
-          "site": "BBC",
-          "href": "https://www.bbc.com/news/articles/cj5y175vxe9ko"
-        },
-        {
-          "title": "Brooklyn chef beaten in subway assault dies",
-          "site": "CBS New York",
-          "href": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
-        },
-        {
-          "title": "Thousands march in cities across the U.S.",
-          "site": "Yahoo News",
-          "href": "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html"
-        }
-      ]
-    },
-    {
-      "id": "gaps",
-      "heading": {
-        "zh": "还没查到的部分",
-        "en": "Still not found",
-        "ko": "아직 찾지 못한 부분"
-      },
-      "type": "bullets",
-      "items": [
-        {
-          "zh": "欧洲陆地：巴黎已公布 12月13日共和国广场集会（见地图）；柏林有人在讨论，截至 12月9日早上没有公布日期和地点。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友评论提到巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹、法兰克福只有询问。",
-          "en": "Continental Europe: Paris has announced a Dec 13 gathering at Place de la République (see map); Berlin is still only being discussed, with no date or place as of the morning of Dec 9. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Readers' comments mention memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam and Frankfurt: only questions.",
-          "ko": "유럽 대륙: 파리는 12월 13일 레퓌블리크 광장 집회를 공지했습니다(지도 참조). 베를린은 논의만 있고 12월 9일 오전 현재 날짜·장소 미공개. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 독자 댓글에 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담·프랑크푸르트는 문의뿐."
-        },
-        {
-          "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
-          "en": "Japan: no rally found; the discussion appears only on X.",
-          "ko": "일본: 집회는 찾지 못했고 관련 논의는 X에서만 보입니다."
-        },
-        {
-          "zh": "美国以下城市只在 UCA 海报上列出，地点时间尚未公布：迈阿密、盐湖城、波特兰、匹兹堡。",
-          "en": "These US cities appear only on the UCA poster, with place and time not yet announced: Miami, Salt Lake City, Portland, Pittsburgh.",
-          "ko": "다음 미국 도시는 UCA 포스터에만 있고 장소·시간 미공개: 마이애미, 솔트레이크시티, 포틀랜드, 피츠버그."
-        },
-        {
-          "zh": "12月8日已用登录状态查看 Threads 和 Instagram，欧洲条目据此更新。",
-          "en": "On Dec 8 I checked Threads and Instagram in a logged-in session, and the European entries were updated accordingly.",
-          "ko": "12월 8일 로그인 상태로 Threads와 Instagram을 확인했고 유럽 항목은 이에 따라 업데이트했습니다."
-        },
-        {
-          "zh": "澳大利亚、新西兰和亚洲其他地区未找到相关活动。",
-          "en": "No events found in Australia, New Zealand or elsewhere in Asia.",
-          "ko": "호주, 뉴질랜드, 그 밖의 아시아 지역에서는 관련 행사를 찾지 못했습니다."
-        },
-        {
-          "zh": "Tony Moon 是否获邀、是否成行，以及是否有专门的筹款渠道：待核实。",
-          "en": "Whether Tony Moon has been invited, whether he goes, and whether a dedicated fundraising channel exists: unverified.",
-          "ko": "Tony Moon의 초청 여부, 실제 방문 여부, 별도 모금 채널 존재 여부: 확인 필요."
-        }
-      ]
-    }
-  ],
   "intro": {
     "zh": "2026年11月25日，42岁的布鲁克林华人厨师梁杰财在纽约地铁遭三名未成年人殴打，12月4日不治身亡。此工具包实时汇总全球游行声援信息，与全球华人和亚裔社区站在一起。",
     "en": "On 25 November 2026, Liang Jie Cai, a 42-year-old Chinese chef in Brooklyn, was beaten by three minors on the New York subway and died on 4 December. This toolkit gathers solidarity march information worldwide in real time, standing with Chinese and Asian communities everywhere.",
@@ -7351,5 +6060,249 @@
         "ko": "사이트 오픈: 전 세계 연대 행사 지구본"
       }
     }
-  ]
+  ],
+  "actions": {
+    "heading": {
+      "zh": "传单、分享与捐款",
+      "en": "Flyers, sharing and donations",
+      "ko": "전단, 공유 및 기부"
+    },
+    "flyers": {
+      "heading": {
+        "zh": "下载传单",
+        "en": "Download flyers",
+        "ko": "전단 다운로드"
+      },
+      "caption": {
+        "zh": "A4 黑白打印",
+        "en": "A4, black and white",
+        "ko": "A4 흑백 인쇄"
+      },
+      "files": [
+        {
+          "code": "zh",
+          "name": "中文",
+          "pdf": "flyers/flyer_zh.pdf"
+        },
+        {
+          "code": "en",
+          "name": "English",
+          "pdf": "flyers/flyer_en.pdf"
+        },
+        {
+          "code": "ja",
+          "name": "日本語",
+          "pdf": "flyers/flyer_ja.pdf"
+        },
+        {
+          "code": "ko",
+          "name": "한국어",
+          "pdf": "flyers/flyer_ko.pdf"
+        },
+        {
+          "code": "de",
+          "name": "Deutsch",
+          "pdf": "flyers/flyer_de.pdf"
+        },
+        {
+          "code": "es",
+          "name": "Español",
+          "pdf": "flyers/flyer_es.pdf"
+        },
+        {
+          "code": "pt",
+          "name": "Português",
+          "pdf": "flyers/flyer_pt.pdf"
+        },
+        {
+          "code": "it",
+          "name": "Italiano",
+          "pdf": "flyers/flyer_it.pdf"
+        },
+        {
+          "code": "nl",
+          "name": "Nederlands",
+          "pdf": "flyers/flyer_nl.pdf"
+        },
+        {
+          "code": "fr",
+          "name": "Français",
+          "pdf": "flyers/flyer_fr.pdf"
+        }
+      ]
+    },
+    "share": {
+      "heading": {
+        "zh": "分享活动页",
+        "en": "Share this page",
+        "ko": "행사 페이지 공유"
+      },
+      "button": {
+        "zh": "复制链接",
+        "en": "Copy link",
+        "ko": "링크 복사"
+      },
+      "copied": {
+        "zh": "链接已复制",
+        "en": "Link copied",
+        "ko": "링크가 복사되었습니다"
+      },
+      "manual": {
+        "zh": "可手动复制下方链接",
+        "en": "Copy the link below",
+        "ko": "아래 링크를 복사하세요"
+      },
+      "urlLabel": {
+        "zh": "活动页链接",
+        "en": "Event page link",
+        "ko": "행사 페이지 링크"
+      },
+      "publicUrl": "https://hayami1-tech.github.io/justice-for-jacky-toolkit/"
+    }
+  },
+  "case": {
+    "heading": {
+      "zh": "案件背景与进展",
+      "en": "Case background and updates",
+      "ko": "사건 배경과 경과"
+    },
+    "intro": {
+      "zh": "梁杰财（Jacky Liang），42 岁，广东人，生前在纽约布鲁克林一家粤菜馆工作。",
+      "en": "Jacky Liang (Liang Jie Cai), 42, was from Guangdong and worked at a Cantonese restaurant in Brooklyn.",
+      "ko": "재키 량(량제차이)은 광둥 출신의 42세 요리사로, 뉴욕 브루클린의 광둥 음식점에서 일했습니다."
+    },
+    "family": {
+      "zh": "家属公开表示：“不要仇恨，不要报复，要正义。”",
+      "en": "The family’s public message was: “No hate, no revenge—justice.”",
+      "ko": "유족은 공개적으로 “증오도 보복도 아닌 정의를”이라고 밝혔습니다."
+    },
+    "posterLink": {
+      "zh": "查看纪念海报",
+      "en": "View the memorial poster",
+      "ko": "추모 포스터 보기"
+    },
+    "timeline": [
+      {
+        "date": {
+          "zh": "11月25日",
+          "en": "Nov 25",
+          "ko": "11월 25일"
+        },
+        "status": "ok",
+        "title": {
+          "zh": "遇袭",
+          "en": "The attack",
+          "ko": "피습"
+        },
+        "text": {
+          "zh": "据媒体报道，梁杰财在布鲁克林乘地铁回家途中遇袭。多数报道指事发于 11 月 25 日晚，家属募捐页写的是 11 月 24 日。",
+          "en": "Media reports say Jacky Liang was attacked on his subway ride home in Brooklyn. Most reports date the attack to the evening of Nov 25, while the family fundraiser lists Nov 24.",
+          "ko": "언론 보도에 따르면 재키 량은 브루클린에서 지하철로 귀가하던 중 폭행당했습니다. 대다수 언론은 11월 25일 저녁으로, 유족의 모금 페이지는 11월 24일로 기록했습니다."
+        },
+        "links": [
+          {
+            "title": "What we know about the subway killing of Jacky Liang",
+            "site": "BBC",
+            "href": "https://www.bbc.com/news/articles/cj5y175vxe9ko"
+          }
+        ]
+      },
+      {
+        "date": {
+          "zh": "12月4日",
+          "en": "Dec 4",
+          "ko": "12월 4일"
+        },
+        "status": "ok",
+        "title": {
+          "zh": "去世",
+          "en": "Death",
+          "ko": "사망"
+        },
+        "text": {
+          "zh": "在 Maimonides 医院去世，法医裁定为他杀；家属决定捐献器官。",
+          "en": "He died at Maimonides hospital; the medical examiner ruled it a homicide, and the family decided to donate his organs.",
+          "ko": "마이모니데스 병원에서 사망했고 검시관은 타살로 판정했습니다. 유족은 장기 기증을 결정했습니다."
+        },
+        "links": [
+          {
+            "title": {
+              "zh": "Brooklyn chef beaten in subway assault dies",
+              "en": "Brooklyn chef beaten in subway assault dies",
+              "ko": "Brooklyn chef beaten in subway assault dies"
+            },
+            "site": "CBS New York",
+            "href": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+          }
+        ]
+      },
+      {
+        "date": {
+          "zh": "12月7日",
+          "en": "Dec 7",
+          "ko": "12월 7일"
+        },
+        "status": "ok",
+        "title": {
+          "zh": "检方提出指控",
+          "en": "Charges filed",
+          "ko": "기소"
+        },
+        "text": {
+          "zh": "大陪审团以二级谋杀、一级过失杀人等罪名起诉 17 岁被告，案件由成人法庭审理。另一名被告案发时 12 岁，在家事法庭被控两项二级谋杀和一项一级过失杀人。布鲁克林检方称，现有证据不足以按仇恨犯罪起诉。",
+          "en": "A grand jury indicted the 17-year-old on charges including second-degree murder and first-degree manslaughter. The case is in adult court. A second defendant, who was 12 at the time, faces two counts of second-degree murder and one count of first-degree manslaughter in Family Court. Brooklyn prosecutors said the available evidence did not support a hate-crime charge.",
+          "ko": "대배심은 17세 피고인을 2급 살인과 1급 과실치사 등의 혐의로 기소했습니다. 사건은 성인 법원에서 다룹니다. 범행 당시 12세였던 다른 피고인은 가정법원에서 2급 살인 두 건과 1급 과실치사 한 건으로 기소됐습니다. 브루클린 검찰은 현재 증거로는 증오범죄 혐의를 적용하기 어렵다고 밝혔습니다."
+        },
+        "links": [
+          {
+            "title": {
+              "zh": "17-year-old indicted on murder charges",
+              "en": "17-year-old indicted on murder charges",
+              "ko": "17-year-old indicted on murder charges"
+            },
+            "site": "AP",
+            "href": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
+          },
+          {
+            "title": {
+              "zh": "NY Post：最年幼嫌疑人被正式控以谋杀",
+              "en": "NY Post: youngest suspect officially charged with murder",
+              "ko": "NY Post: 최연소 용의자 살인 혐의 정식 기소"
+            },
+            "site": "NY Post",
+            "href": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/"
+          }
+        ]
+      },
+      {
+        "date": {
+          "zh": "12月14日",
+          "en": "Dec 14",
+          "ko": "12월 14일"
+        },
+        "status": "plan",
+        "title": {
+          "zh": "17 岁被告提审",
+          "en": "Arraignment of the 17-year-old",
+          "ko": "17세 피고인 기소 인부 절차"
+        },
+        "text": {
+          "zh": "据 NBC 报道，17 岁被告的提审定于 12 月 14 日。检方希望案件继续由成人法庭审理。",
+          "en": "NBC reported that the 17-year-old’s arraignment was scheduled for Dec 14. Prosecutors want the case to remain in adult court.",
+          "ko": "NBC에 따르면 17세 피고인의 기소 인부 절차는 12월 14일로 예정됐습니다. 검찰은 사건을 성인 법원에서 계속 다루기를 원합니다."
+        },
+        "links": [
+          {
+            "title": {
+              "zh": "Charges upgraded to murder",
+              "en": "Charges upgraded to murder",
+              "ko": "Charges upgraded to murder"
+            },
+            "site": "NBC News",
+            "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          }
+        ]
+      }
+    ]
+  }
 }
