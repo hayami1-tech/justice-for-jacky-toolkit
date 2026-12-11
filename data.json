@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月10日 20:21（柏林时间 CET）",
-    "en": "Last updated: Dec 10, 2026 20:21 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 10일 20:21(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月11日 08:30（柏林时间 CET）",
+    "en": "Last updated: Dec 11, 2026 08:30 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 11일 08:30(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -3575,14 +3575,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "13:00 集合 · 14:00 出发 · 16:00 结束（巴黎时间）",
-            "en": "13:00 gathering · 14:00 march departs · 16:00 ends (Paris time)",
-            "ko": "13:00 집결 · 14:00 출발 · 16:00 종료(파리 시간)"
+            "zh": "13:00 集合 · 14:00 出发 · 16:00 抵达并解散（巴黎时间）",
+            "en": "13:00 gathering · 14:00 march departs · 16:00 arrival and dispersal (Paris time)",
+            "ko": "13:00 집결 · 14:00 출발 · 16:00 도착 및 해산(파리 시간)"
           },
           "venue": {
-            "zh": "巴士底广场 Place de la Bastille（Arsenal 一侧平台 terre-plein de l’Arsenal）→ 终点共和国广场 Place de la République",
-            "en": "Place de la Bastille (terre-plein de l’Arsenal) → ends at Place de la République",
-            "ko": "바스티유 광장(terre-plein de l’Arsenal) → 레퓌블리크 광장에서 종료"
+            "zh": "巴士底广场 Place de la Bastille（Arsenal 一侧平台 terre-plein de l’Arsenal）→ Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 终点共和国广场 Place de la République（约 1.8 公里）",
+            "en": "Place de la Bastille (terre-plein de l’Arsenal) → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → Place de la République (about 1.8 km)",
+            "ko": "바스티유 광장(terre-plein de l’Arsenal) → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 레퓌블리크 광장(약 1.8km)"
           },
           "join": {
             "zh": "现场参加，欢迎任何国籍、族裔、性别和文化背景的人；出发前请看原帖的正式通知",
@@ -3591,9 +3591,9 @@
           },
           "kind": "upcoming",
           "note": {
-            "zh": "最新安排（出发和结束时间、终点）据网友提供，待确认；出发前请看原帖的正式通知。和 12月13日共和国广场的烛光集会是两场不同的活动。",
-            "en": "Latest schedule (departure/end times and end point) shared by a reader, unconfirmed; check the original post before going. Separate from the Dec 13 candlelight gathering at Place de la République.",
-            "ko": "최신 일정(출발·종료 시간과 종료 지점)은 독자 제보로 확인 대기; 출발 전 원문 공지를 확인하세요. 12월 13일 레퓌블리크 광장 촛불 집회와는 별개입니다."
+            "zh": "已确认：据网友提供（组织者私信），巴黎方面已确认报批成功。活动名“MARCHE BLANCHE POUR JACKY JIE CAI LIANG”（白色游行）。路线：巴士底广场 → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 共和国广场，约 1.8 公里。和 12月13日共和国广场的烛光集会是两场不同的活动。",
+            "en": "Confirmed: per information shared by a reader (organizer via DM), the Paris organizers confirmed the march has been approved. Event name: “MARCHE BLANCHE POUR JACKY JIE CAI LIANG” (white march). Route: Place de la Bastille → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → Place de la République, about 1.8 km. Separate from the Dec 13 candlelight gathering at Place de la République.",
+            "ko": "확정: 독자 제보(DM을 통한 주최 측 정보)에 따르면 파리 주최 측이 행진 신고가 승인되었다고 확인했습니다. 행사명: “MARCHE BLANCHE POUR JACKY JIE CAI LIANG”(화이트 행진). 경로: 바스티유 광장 → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 레퓌블리크 광장, 약 1.8km. 12월 13일 레퓌블리크 광장 촛불 집회와는 별개입니다."
           }
         },
         {
@@ -3638,9 +3638,9 @@
       "sources": [
         {
           "title": {
-            "zh": "“STOP ASIAN HATE｜巴黎和平游行”（12月12日 巴士底广场，暂定）",
-            "en": "“STOP ASIAN HATE | Paris peaceful march” (Dec 12, Place de la Bastille, tentative)",
-            "ko": "“STOP ASIAN HATE | 파리 평화 행진”(12월 12일 바스티유 광장, 잠정)"
+            "zh": "“STOP ASIAN HATE｜巴黎和平游行”（12月12日 巴士底广场）",
+            "en": "“STOP ASIAN HATE | Paris peaceful march” (Dec 12, Place de la Bastille)",
+            "ko": "“STOP ASIAN HATE | 파리 평화 행진”(12월 12일 바스티유 광장)"
           },
           "site": {
             "zh": "Threads 原帖",
@@ -3756,7 +3756,7 @@
       "region": "eu",
       "lat": 45.4731,
       "lng": 9.1955,
-      "kind": "unconfirmed",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -3789,11 +3789,11 @@
             "en": "Peaceful, nonviolent, nonpartisan, open to all",
             "ko": "평화·비폭력·무당파, 누구나 참여"
           },
-          "kind": "unconfirmed",
+          "kind": "upcoming",
           "note": {
-            "zh": "待确认：据网友提供的最新消息，活动改为在和平门静坐，主办方称警方已确认安排并将派员到场；此前海报写的是美国总领馆→Paolo Sarpi 路线。暂无公开链接。",
-            "en": "Unconfirmed: per the latest reader-shared update, the event is now a sit-in at Arco della Pace, and the organizer says police have confirmed the arrangements and will be present; the earlier poster gave a US Consulate → Via Paolo Sarpi route. No public link yet.",
-            "ko": "확인 대기: 최신 독자 제보에 따르면 평화의 문 연좌 시위로 변경, 주최 측은 경찰이 일정을 확인하고 현장에 배치된다고 밝힘; 이전 포스터는 미국 총영사관 → Paolo Sarpi 경로. 아직 공개 링크 없음."
+            "zh": "已确认：据网友提供（组织者私信），主办方称警方已确认安排并将派员到场；活动在和平门静坐。此前海报写的是美国总领馆→Paolo Sarpi 路线。暂无公开链接。",
+            "en": "Confirmed: per information shared by a reader (organizer via DM), the organizer says the police have confirmed the arrangements and will be present; the event is a sit-in at Arco della Pace. The earlier poster gave a US Consulate → Via Paolo Sarpi route. No public link yet.",
+            "ko": "확정: 독자 제보(DM을 통한 주최 측 정보)에 따르면 주최 측은 경찰이 일정을 확인하고 현장에 배치된다고 밝혔습니다. 행사는 평화의 문 연좌 시위로 진행됩니다. 이전 포스터는 미국 총영사관 → Paolo Sarpi 경로. 아직 공개 링크 없음."
           }
         }
       ],
@@ -5631,6 +5631,78 @@
           },
           "site": "LivinintheUK",
           "href": "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/"
+        }
+      ]
+    },
+    {
+      "id": "edinburgh",
+      "name": {
+        "zh": "爱丁堡",
+        "en": "Edinburgh",
+        "ko": "에든버러"
+      },
+      "country": {
+        "zh": "英国",
+        "en": "United Kingdom",
+        "ko": "영국"
+      },
+      "region": "uk",
+      "lat": 55.9425,
+      "lng": -3.189,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "爱丁堡烛光守夜·悼念梁杰财",
+            "en": "Edinburgh Candlelight Vigil · In memory of Jacky Jie Cai Liang",
+            "ko": "에든버러 촛불 추모 모임 · 량제차이 추모"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "16:00 开始，最晚 18:00 结束（英国时间）",
+            "en": "From 16:00, ending by 18:00 (UK time)",
+            "ko": "16:00 시작, 늦어도 18:00 종료(영국 시간)"
+          },
+          "venue": {
+            "zh": "Meadows Compass（Middle Meadow Walk 与 North Meadow Walk 交汇处，The Meadows）",
+            "en": "Meadows Compass (where Middle Meadow Walk meets North Meadow Walk, The Meadows)",
+            "ko": "Meadows Compass(Middle Meadow Walk와 North Meadow Walk가 만나는 곳, The Meadows)"
+          },
+          "org": {
+            "zh": "海报未署名",
+            "en": "Not named on the poster",
+            "ko": "포스터에 주최 표기 없음"
+          },
+          "join": {
+            "zh": "现场参加，欢迎所有人；海报上有扫码加入 WhatsApp 群的二维码",
+            "en": "Attend in person, all welcome; the poster has a QR code to join the WhatsApp group",
+            "ko": "현장 참석, 누구나 환영; 포스터에 WhatsApp 그룹 참여용 QR 코드 있음"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "已确认（网友提供，Threads 回复附三语海报）。这是一场原地举行的烛光守夜，不是游行。天气预报有雨，请带伞，穿保暖、防水的衣物；欢迎带上标语牌；鲜花和蜡烛可随意携带，建议使用电子蜡烛；现场可能会设留言板，欢迎写下对受害者的悼念或分享自己遭遇歧视的经历。",
+            "en": "Confirmed (shared by a reader, Threads reply with a poster in 3 languages). This is a static vigil, not a march. Rain is forecast, so bring an umbrella and wear warm, waterproof clothing; bring a sign or placard; flowers or a candle are welcome, battery-operated candles encouraged; there may be a board where you can leave a tribute to the victims or share your own experience of discrimination.",
+            "ko": "확정(독자 제보, 3개 언어 포스터가 첨부된 Threads 댓글). 행진이 아닌 한자리에서 진행하는 촛불 추모 모임입니다. 비가 예보되어 있으니 우산을 챙기고 따뜻하고 방수가 되는 옷을 입으세요. 피켓 지참 환영; 꽃이나 촛불은 원하면 가져오세요(건전지 촛불 권장); 희생자를 추모하는 글이나 차별 경험을 남길 수 있는 게시판이 마련될 수 있습니다."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "爱丁堡烛光守夜·悼念梁杰财（三语海报）",
+            "en": "Edinburgh Candlelight Vigil in memory of Jacky Jie Cai Liang (poster in 3 languages)",
+            "ko": "에든버러 촛불 추모 모임 · 량제차이 추모(3개 언어 포스터)"
+          },
+          "site": {
+            "zh": "网友提供（Threads，附三语海报）",
+            "en": "Shared by a reader on Threads (poster in 3 languages)",
+            "ko": "독자 제보(Threads, 3개 언어 포스터 포함)"
+          },
+          "href": "https://www.threads.com/@cdiao_brian/post/DgxvPthCAvS"
         }
       ]
     },
@@ -9102,9 +9174,9 @@
           "ko": "파리: 파리 Threads 원문에 댓글을 남기고 이후 소식을 확인하세요."
         },
         {
-          "zh": "法国、德国、荷兰发起游行或集会需要提前向当地警方或市政府申报。巴黎发起人已提交申请等批准；柏林有网友表示可以帮忙向警方申请小型集会。",
-          "en": "In France, Germany and the Netherlands a march or rally must be notified to the local police or city in advance. The Paris organizer has filed and is awaiting approval; in Berlin someone offered to help apply for a small gathering.",
-          "ko": "프랑스, 독일, 네덜란드에서는 행진이나 집회를 사전에 현지 경찰이나 시청에 신고해야 합니다. 파리 발의자는 신고 후 승인을 기다리는 중이고, 베를린에서는 소규모 집회 신고를 돕겠다는 이용자가 있습니다."
+          "zh": "法国、德国、荷兰发起游行或集会需要提前向当地警方或市政府申报。巴黎 12月12日游行已确认；柏林有网友表示可以帮忙向警方申请小型集会。",
+          "en": "In France, Germany and the Netherlands a march or rally must be notified to the local police or city in advance. The Paris Dec 12 march is confirmed; in Berlin someone offered to help apply for a small gathering.",
+          "ko": "프랑스, 독일, 네덜란드에서는 행진이나 집회를 사전에 현지 경찰이나 시청에 신고해야 합니다. 파리 12월 12일 행진은 승인이 완료되었고, 베를린에서는 소규모 집회 신고를 돕겠다는 이용자가 있습니다."
         }
       ]
     },
@@ -9286,9 +9358,9 @@
       "type": "bullets",
       "items": [
         {
-          "zh": "欧洲陆地：巴黎有两场——12月12日巴士底广场游行（暂定）和 12月13日共和国广场集会（见地图）。柏林：一条公开小红书帖子写明 12月12日（六）大约中午 12:00 有 Anti-Asian Hate 活动，地点 Alexanderplatz–Unter den Linden–勃兰登堡门（由大家自发组织，待确认），已更新地图上的柏林条目。法兰克福 12月11日烛光悼念会已加入地图。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友提到杜塞尔多夫本周末有游行，巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹只有询问。",
-          "en": "Continental Europe: Paris has two events, a Dec 12 march at Place de la Bastille (tentative) and a Dec 13 gathering at Place de la République (see map). Berlin: a public Xiaohongshu post gives an Anti-Asian Hate event on Sat Dec 12, around 12:00 noon, at Alexanderplatz–Unter den Linden–Brandenburg Gate (organized spontaneously by participants, unconfirmed); the Berlin entry on the map has been updated. Frankfurt's Dec 11 candlelight vigil is now on the map. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Users mention a Düsseldorf march this weekend and memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam: only questions.",
-          "ko": "유럽 대륙: 파리는 두 행사 — 12월 12일 바스티유 광장 행진(잠정)과 12월 13일 레퓌블리크 광장 집회(지도 참조). 베를린: 공개 샤오훙수 게시물에 12월 12일(토) 약 12:00(정오) Anti-Asian Hate 행사가 Alexanderplatz–Unter den Linden–브란덴부르크 문에서 열린다고 적혀 있습니다(참가자 자발적 조직, 확인 대기). 지도의 베를린 항목을 업데이트했습니다. 프랑크푸르트 12월 11일 촛불 추모회를 지도에 추가했습니다. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 뒤셀도르프 이번 주말 행진, 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담은 문의뿐."
+          "zh": "欧洲陆地：巴黎有两场——12月12日巴士底广场游行（已确认）和 12月13日共和国广场集会（见地图）。柏林：一条公开小红书帖子写明 12月12日（六）大约中午 12:00 有 Anti-Asian Hate 活动，地点 Alexanderplatz–Unter den Linden–勃兰登堡门（由大家自发组织，待确认），已更新地图上的柏林条目。法兰克福 12月11日烛光悼念会已加入地图。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友提到杜塞尔多夫本周末有游行，巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹只有询问。",
+          "en": "Continental Europe: Paris has two events, a Dec 12 march at Place de la Bastille (confirmed) and a Dec 13 gathering at Place de la République (see map). Berlin: a public Xiaohongshu post gives an Anti-Asian Hate event on Sat Dec 12, around 12:00 noon, at Alexanderplatz–Unter den Linden–Brandenburg Gate (organized spontaneously by participants, unconfirmed); the Berlin entry on the map has been updated. Frankfurt's Dec 11 candlelight vigil is now on the map. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Users mention a Düsseldorf march this weekend and memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam: only questions.",
+          "ko": "유럽 대륙: 파리는 두 행사 — 12월 12일 바스티유 광장 행진(확정)과 12월 13일 레퓌블리크 광장 집회(지도 참조). 베를린: 공개 샤오훙수 게시물에 12월 12일(토) 약 12:00(정오) Anti-Asian Hate 행사가 Alexanderplatz–Unter den Linden–브란덴부르크 문에서 열린다고 적혀 있습니다(참가자 자발적 조직, 확인 대기). 지도의 베를린 항목을 업데이트했습니다. 프랑크푸르트 12월 11일 촛불 추모회를 지도에 추가했습니다. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 뒤셀도르프 이번 주말 행진, 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담은 문의뿐."
         },
         {
           "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
@@ -9329,6 +9401,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-11 08:30（柏林时间）",
+        "en": "2026-12-11 08:30 (Berlin time)",
+        "ko": "2026-12-11 08:30(베를린 시간)"
+      },
+      "zh": "巴黎 12月12日和平游行（白色游行 MARCHE BLANCHE POUR JACKY JIE CAI LIANG）改为“已确认”（网友提供，组织者私信）；补充路线：巴士底广场 → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 共和国广场，约 1.8 公里，13:00 集合、14:00 出发、16:00 抵达并解散。米兰 12月13日和平门静坐由“待确认”改为“已确认”（网友提供，组织者私信：警方已确认）。新增爱丁堡：12月12日（六）16:00–18:00 Meadows Compass 烛光守夜·悼念梁杰财（原地守夜，非游行；网友提供，已确认）。",
+      "en": "Paris Dec 12 peaceful march (white march “MARCHE BLANCHE POUR JACKY JIE CAI LIANG”) now marked “Confirmed” (reader-provided, organizer via DM); route added: Place de la Bastille → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → Place de la République, about 1.8 km, gathering 13:00, departure 14:00, arrival and dispersal 16:00. Milan Dec 13 sit-in at Arco della Pace changed from “unconfirmed” to “Confirmed” (reader-provided, organizer via DM: police have confirmed). Added Edinburgh: candlelight vigil in memory of Jacky Jie Cai Liang, Sat Dec 12, 16:00–18:00 at Meadows Compass (static vigil, not a march; reader-provided, confirmed).",
+      "ko": "파리 12월 12일 평화 행진(화이트 행진 “MARCHE BLANCHE POUR JACKY JIE CAI LIANG”)을 “확정”으로 변경(독자 제보, DM을 통한 주최 측 정보); 경로 추가: 바스티유 광장 → Boulevard Beaumarchais → Boulevard des Filles du Calvaire → Boulevard du Temple → 레퓌블리크 광장, 약 1.8km, 13:00 집결, 14:00 출발, 16:00 도착 및 해산. 밀라노 12월 13일 평화의 문 연좌 시위를 “확인 대기”에서 “확정”으로 변경(독자 제보, DM을 통한 주최 측 정보: 경찰 확인 완료). 에든버러 추가: 12월 12일(토) 16:00–18:00 Meadows Compass 촛불 추모 모임 · 량제차이 추모(행진이 아닌 추모 모임; 독자 제보, 확정).",
+      "brief": {
+        "zh": "巴黎 12月12日游行已确认，补充路线；\n米兰 12月13日静坐改为已确认；\n新增爱丁堡烛光守夜",
+        "en": "Paris Dec 12 march confirmed, route added;\nMilan Dec 13 sit-in now confirmed;\nadded Edinburgh candlelight vigil",
+        "ko": "파리 12월 12일 행진 확정, 경로 추가;\n밀라노 12월 13일 연좌 확정으로 변경;\n에든버러 촛불 추모 모임 추가"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-10 20:21（柏林时间）",
