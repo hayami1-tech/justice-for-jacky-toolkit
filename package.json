@@ -1,0 +1,14 @@
+{
+  "name": "justice-for-jacky-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Global Solidarity March Real-time Toolkit static site and data validation scripts",
+  "scripts": {
+    "build:data": "node build/make_data_js.cjs",
+    "validate": "node scripts/validate_data.mjs",
+    "test": "node scripts/validate_data.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
