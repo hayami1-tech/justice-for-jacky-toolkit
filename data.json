@@ -9652,6 +9652,25 @@
         },
         {
           "title": {
+            "zh": "换上“WE ARE JACKY”纪念头像",
+            "en": "Change your profile picture: WE ARE JACKY",
+            "ko": "프로필 사진 바꾸기: WE ARE JACKY"
+          },
+          "text": {
+            "zh": "几秒钟给自己的头像加上“WE ARE JACKY”纪念横幅，在网上和梁杰财的家人站在一起。照片只在你自己的设备上处理，不会上传。网站还提供T恤、贴纸、车贴的免费印刷文件，可以拿到附近的印刷店制作。",
+            "en": "Add a “WE ARE JACKY” memorial banner to your profile picture in a few seconds and stand with Jacky’s family online. Photos are processed on your own device and never uploaded. The site also has free print files for T-shirts, stickers and car magnets that you can take to a local print shop.",
+            "ko": "몇 초 만에 프로필 사진에 “WE ARE JACKY” 추모 배너를 넣어 온라인에서 유족과 함께하세요. 사진은 내 기기에서만 처리되며 업로드되지 않습니다. 티셔츠, 스티커, 차량용 자석 스티커의 무료 인쇄 파일도 있어 가까운 인쇄소에서 만들 수 있습니다."
+          },
+          "links": [
+            {
+              "title": "We Are Jacky — memorial profile picture frame",
+              "site": "wearejacky.pages.dev",
+              "href": "https://wearejacky.pages.dev/"
+            }
+          ]
+        },
+        {
+          "title": {
             "zh": "捐款支持家属",
             "en": "Donate to the family",
             "ko": "유족을 위해 기부하기"
