@@ -4181,6 +4181,77 @@
       ]
     },
     {
+      "id": "tuebingen",
+      "name": {
+        "zh": "图宾根",
+        "en": "Tübingen",
+        "ko": "튀빙겐"
+      },
+      "country": {
+        "zh": "德国",
+        "en": "Germany",
+        "ko": "독일"
+      },
+      "region": "eu",
+      "lat": 48.5187,
+      "lng": 9.0579,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "梁杰财追思静默集会",
+            "en": "Silent vigil in memory of Jacky Liang",
+            "ko": "량제차이(재키 량)를 기리는 침묵 추모 집회"
+          },
+          "date": {
+            "zh": "2026年12月13日（日）",
+            "en": "Sun, Dec 13, 2026",
+            "ko": "2026년 12월 13일(일)"
+          },
+          "time": {
+            "zh": "14:15–16:45（德国时间 CET）",
+            "en": "14:15–16:45 (CET)",
+            "ko": "14:15–16:45(독일 현지 시각, CET)"
+          },
+          "venue": {
+            "zh": "Neckarbrücke 通往 Platanenallee 的下行入口，鸽子塔旁，图宾根",
+            "en": "Neckarbrücke, at the steps down to Platanenallee, next to the pigeon tower, Tübingen",
+            "ko": "튀빙겐 Neckarbrücke에서 Platanenallee로 내려가는 계단, 비둘기 탑 옆"
+          },
+          "org": {
+            "zh": "本地活动发起人",
+            "en": "Local event organizer",
+            "ko": "현지 행사 주최자"
+          },
+          "join": {
+            "zh": "可到场参加。欢迎携带鲜花、与活动主题相关的标语或电子蜡烛。请勿携带政党旗帜或与主题无关的标语。",
+            "en": "Attend in person. Flowers, signs related to the vigil, and battery-powered candles are welcome. Please leave party flags and unrelated signs at home.",
+            "ko": "현장 참여. 꽃, 추모 집회 주제에 맞는 팻말, LED 촛불을 가져오셔도 됩니다. 정당 깃발과 주제에 무관한 팻말은 삼가 주세요."
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "静默集会，无演讲或募捐。",
+            "en": "The vigil will be held in silence, with no speeches or fundraising.",
+            "ko": "침묵으로 진행되며, 연설이나 모금은 없습니다."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "图宾根静默追思集会海报（12月13日）",
+            "en": "Tübingen silent vigil poster (Dec 13)",
+            "ko": "튀빙겐 침묵 추모 집회 포스터(12월 13일)"
+          },
+          "site": {
+            "zh": "活动发起人提供",
+            "en": "Provided by the event organizer",
+            "ko": "행사 주최자 제공"
+          }
+        }
+      ]
+    },
+    {
       "id": "heidelberg",
       "name": {
         "zh": "海德堡",
