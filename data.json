@@ -7277,6 +7277,106 @@
       ]
     },
     {
+      "id": "helsinki",
+      "name": {
+        "zh": "赫尔辛基",
+        "en": "Helsinki",
+        "ko": "헬싱키"
+      },
+      "country": {
+        "zh": "芬兰",
+        "en": "Finland",
+        "ko": "핀란드"
+      },
+      "region": "eu",
+      "lat": 60.1676,
+      "lng": 24.954,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "Stop Asian Hate · 赫尔辛基和平声援游行",
+            "en": "Stop Asian Hate · Helsinki Peace March",
+            "ko": "Stop Asian Hate · 헬싱키 평화 연대 행진"
+          },
+          "date": {
+            "zh": "12月19日（六）",
+            "en": "Sat, Dec 19",
+            "ko": "12월 19일(토)"
+          },
+          "time": {
+            "zh": "13:00 集合 · 16:00 结束（赫尔辛基当地时间）",
+            "en": "Gather at 13:00 · End at 16:00 (Helsinki local time)",
+            "ko": "13:00 집결 · 16:00 종료(헬싱키 현지 시간)"
+          },
+          "venue": {
+            "zh": "Kauppatori（赫尔辛基集市广场） → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori（市民广场）",
+            "en": "Kauppatori (Helsinki Market Square) → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori (Citizens’ Square)",
+            "ko": "Kauppatori(헬싱키 마켓 광장) → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori(시민 광장)"
+          },
+          "org": {
+            "zh": "由个人发起，当地中国留学生及志愿者协助组织",
+            "en": "Initiated by an individual with support from local Chinese students and volunteers",
+            "ko": "개인이 제안하고 현지 중국인 유학생과 자원봉사자들이 준비를 돕는 행사"
+          },
+          "join": {
+            "zh": "欢迎所有人参加，无需报名，直接到场即可。建议扫描活动海报上的二维码加入 WhatsApp 群。",
+            "en": "Everyone is welcome. No registration is required. Come directly to the meeting point. We recommend scanning the QR code on the poster to join the WhatsApp group.",
+            "ko": "누구나 사전 신청 없이 집결 장소로 바로 오시면 됩니다. 행사 포스터의 QR 코드를 스캔해 WhatsApp 단체 채팅방에 참여하시기를 권합니다."
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "具体集合位置及最新活动安排请关注 WhatsApp 群内通知。",
+            "en": "Check the WhatsApp group for the exact meeting spot and the latest event updates.",
+            "ko": "정확한 집결 위치와 최신 행사 일정은 WhatsApp 단체 채팅방 공지를 확인해 주세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "发起人确认已向当地警方报备",
+            "en": "The organizer confirmed that local police have been notified",
+            "ko": "주최자에 따르면 현지 경찰에 행진 신고를 마쳤습니다"
+          },
+          "site": {
+            "zh": "WhatsApp 群内通知",
+            "en": "WhatsApp group update",
+            "ko": "WhatsApp 단체 채팅방 공지"
+          }
+        },
+        {
+          "title": {
+            "zh": "活动海报 · 扫码加入 WhatsApp 群",
+            "en": "March poster · Scan to join the WhatsApp group",
+            "ko": "행진 포스터 · QR 코드로 WhatsApp 그룹 참여"
+          },
+          "site": {
+            "zh": "发起人提供 · 点击查看原图",
+            "en": "Provided by the organizer · Open full image",
+            "ko": "주최자 제공 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/poster.png",
+          "preview": "image",
+          "portrait": true
+        },
+        {
+          "title": {
+            "zh": "游行路线图 · Kauppatori → Kansalaistori",
+            "en": "March route · Kauppatori → Kansalaistori",
+            "ko": "행진 경로 · Kauppatori → Kansalaistori"
+          },
+          "site": {
+            "zh": "发起人提供 · 点击查看原图",
+            "en": "Provided by the organizer · Open full image",
+            "ko": "주최자 제공 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/route.png",
+          "preview": "image"
+        }
+      ]
+    },
+    {
       "id": "frankfurt",
       "name": {
         "zh": "法兰克福",

@@ -35,8 +35,18 @@
   const propsHtml = (items) => '<dl class="props">' + items.map(([k, v]) => "<dt>" + E(k) + "</dt><dd>" + v + "</dd>").join("") + "</dl>";
   const linksHtml = (links) => {
     if (!links || !links.length) return "";
-    return '<ul class="links">' + links.map((s) => {
+    // Keep the normal link layout unless a source opts into a local image preview.
+    const picture = (s) => s.preview === "image" && /^assets\/[a-z0-9_/-]+\.(?:png|webp|jpe?g)$/i.test(s.href || "");
+    const layout = links.some(picture) ? ' style="display:flex;flex-wrap:wrap"' : "";
+    return '<ul class="links"' + layout + '>' + links.map((s) => {
       const inner = '<span class="link-title">' + E(s.title) + '</span><span class="link-site">' + E(s.site) + "</span>";
+      if (picture(s)) {
+        const size = s.portrait ? "1 1 265px" : "2 1 340px";
+        const src = esc(s.href);
+        return '<li style="min-width:0;flex:' + size + '"><a href="' + src + '" target="_blank" rel="noopener noreferrer">' +
+          inner + '<img src="' + src + '" alt="" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin-top:8px"></a></li>';
+      }
+      if (layout && !s.href) return '<li style="flex:1 0 100%"><div class="link-nolink">' + inner + "</div></li>";
       return s.href
         ? '<li><a href="' + esc(s.href) + '" target="_blank" rel="noopener noreferrer">' + inner + "</a></li>"
         : '<li><div class="link-nolink">' + inner + "</div></li>";
