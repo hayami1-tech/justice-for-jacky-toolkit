@@ -7373,6 +7373,46 @@
           },
           "href": "assets/helsinki-2026-12-19/route.png",
           "preview": "image"
+        },
+        {
+          "title": {
+            "zh": "中文倡议海报 · 请行动，请发声！",
+            "en": "Chinese poster · Take action, speak up!",
+            "ko": "중국어 호소문 · 행동하고 목소리를 내 주세요!"
+          },
+          "site": {
+            "zh": "含 WhatsApp 群二维码 · 点击查看原图",
+            "en": "WhatsApp group QR code · Open full image",
+            "ko": "WhatsApp 그룹 QR 코드 포함 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/statement-zh.png",
+          "preview": "image",
+          "portrait": true,
+          "alt": {
+            "zh": "海报呼吁悼念受害者、反对种族歧视，并邀请大家参与志愿服务、分享经历、提供物资或转发海报。",
+            "en": "The poster calls for solidarity against racism and invites people to volunteer, share their experiences, lend equipment, donate supplies or share the poster.",
+            "ko": "인종차별에 반대하고 희생자를 추모하며 자원봉사, 경험 공유, 물품 지원이나 포스터 공유로 참여해 달라는 호소문입니다."
+          }
+        },
+        {
+          "title": {
+            "zh": "英文倡议海报 · We Will Not Stay Silent",
+            "en": "English poster · We Will Not Stay Silent",
+            "ko": "영어 호소문 · We Will Not Stay Silent"
+          },
+          "site": {
+            "zh": "含 WhatsApp 群二维码 · 点击查看原图",
+            "en": "WhatsApp group QR code · Open full image",
+            "ko": "WhatsApp 그룹 QR 코드 포함 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/statement-en.png",
+          "preview": "image",
+          "portrait": true,
+          "alt": {
+            "zh": "海报呼吁在芬兰共同悼念受害者、反对暴力与种族歧视。可协助筹备和现场协调，或提供音响、饮用水和标语制作材料。",
+            "en": "The poster invites everyone in Finland to mourn the victim and speak out against violence and racism. Participants can help organize the march or provide sound equipment, water and sign-making materials.",
+            "ko": "핀란드에서 함께 희생자를 추모하고 폭력과 인종차별에 반대하자는 호소문입니다. 행사 준비와 현장 진행을 돕거나 음향 장비, 식수, 피켓 재료를 지원할 수 있습니다."
+          }
         }
       ]
     },

@@ -41,10 +41,11 @@
     return '<ul class="links"' + layout + '>' + links.map((s) => {
       const inner = '<span class="link-title">' + E(s.title) + '</span><span class="link-site">' + E(s.site) + "</span>";
       if (picture(s)) {
-        const size = s.portrait ? "1 1 265px" : "2 1 340px";
+        // Pair images on wide screens and stack them when space is limited.
+        const size = s.portrait ? "1 1 max(265px, 34%)" : "2 1 max(340px, 50%)";
         const src = esc(s.href);
         return '<li style="min-width:0;flex:' + size + '"><a href="' + src + '" target="_blank" rel="noopener noreferrer">' +
-          inner + '<img src="' + src + '" alt="" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin-top:8px"></a></li>';
+          inner + '<img src="' + src + '" alt="' + E(s.alt) + '" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:' + (s.portrait && s.alt ? '760px' : '420px') + ';object-fit:contain;margin-top:8px"></a></li>';
       }
       if (layout && !s.href) return '<li style="flex:1 0 100%"><div class="link-nolink">' + inner + "</div></li>";
       return s.href
