@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月12日 12:00（柏林时间 CET）",
-    "en": "Last updated: Dec 12, 2026 12:00 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 12일 12:00(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月12日 20:27（柏林时间 CET）",
+    "en": "Last updated: Dec 12, 2026 20:27 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 12일 20:27(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 12041113,
+    "amount": 12189543,
     "currency": "USD",
-    "donors": 156605,
-    "asOf": "2026-12-12 12:00",
+    "donors": 158341,
+    "asOf": "2026-12-12 20:27",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign page (raised 12041113 USD, 156605 donations), read 2026-12-12 12:00 Berlin time",
+    "source": "GoFundMe campaign page (raised 12189543 USD, 158341 donors), read 2026-12-12 20:27 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -1390,6 +1390,39 @@
             "en": "Location changed: moved from the Lincoln Memorial to the North Washington Monument Grounds",
             "ko": "장소 변경: 링컨 기념관에서 워싱턴 기념탑 북쪽 부지로 이동"
           }
+        },
+        {
+          "title": {
+            "zh": "12/12 另一场社区集会（林肯纪念堂）",
+            "en": "Separate 12/12 community gathering (Lincoln Memorial)",
+            "ko": "12/12 별도 지역사회 모임(링컨 기념관)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:00–16:00（ET）",
+            "en": "13:00–16:00 (ET)",
+            "ko": "13:00–16:00(ET)"
+          },
+          "venue": {
+            "zh": "林肯纪念堂 Lincoln Memorial",
+            "en": "Lincoln Memorial",
+            "ko": "링컨 기념관"
+          },
+          "org": {
+            "zh": "民间自发（公开帖称“不设大舞台”）",
+            "en": "Grassroots (public post says \"no big stage\")",
+            "ko": "자발적 시민 모임(공개 게시물: \"큰 무대 없음\")"
+          },
+          "join": {
+            "zh": "现场参加；出发前以公开帖最新通知为准",
+            "en": "Attend in person; check the public post for the latest notice",
+            "ko": "현장 참석; 출발 전 공개 게시물 최신 공지 확인"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1431,6 +1464,19 @@
             "ko": "X · UCA 공식 계정"
           },
           "href": "https://x.com/ucasocial/status/2130011776079282238"
+        },
+        {
+          "title": {
+            "zh": "Threads 公开帖：12/12 林肯纪念堂集会",
+            "en": "Public Threads post: 12/12 gathering at the Lincoln Memorial",
+            "ko": "Threads 공개 게시물: 12/12 링컨 기념관 모임"
+          },
+          "site": {
+            "zh": "Threads 公开帖",
+            "en": "Public Threads post",
+            "ko": "Threads 공개 게시물"
+          },
+          "href": "https://www.threads.com/@swingtoperfect/post/Dg1f4U7G-oq"
         }
       ]
     },
@@ -2348,6 +2394,39 @@
             "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
           "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "社区烛光追思会：纪念梁杰财",
+            "en": "Community vigil in loving memory of Jie Cai \"Jacky\" Liang",
+            "ko": "재키 량 추모 지역사회 촛불 추모회"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "16:00 集合 · 16:30 追思仪式 · 17:30 结束（PT）",
+            "en": "16:00 gathering · 16:30 memorial program · ends 17:30 (PT)",
+            "ko": "16:00 집결 · 16:30 추모 프로그램 · 17:30 종료(PT)"
+          },
+          "venue": {
+            "zh": "洛杉矶州立历史公园 Los Angeles State Historic Park，900 N Broadway（地铁 A 线 Chinatown 站）",
+            "en": "Los Angeles State Historic Park, 900 N Broadway (Metro A Line, Chinatown Station)",
+            "ko": "Los Angeles State Historic Park, 900 N Broadway(메트로 A선 Chinatown역)"
+          },
+          "org": {
+            "zh": "列于南加州亚太社区基金会（APCF）社区活动日历",
+            "en": "Listed on the Asian Pacific Community Fund (APCF) community events calendar",
+            "ko": "남가주 아시아태평양 커뮤니티 기금(APCF) 지역 행사 달력에 등재"
+          },
+          "join": {
+            "zh": "现场参加；现场有停车位，另可停 Blossom Plaza（LADOT 757 号停车场）",
+            "en": "Attend in person; onsite parking, plus Blossom Plaza (LADOT Lot 757)",
+            "ko": "현장 참석; 현장 주차 가능, Blossom Plaza(LADOT 757번 주차장)도 이용 가능"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -2402,6 +2481,19 @@
             "ko": "Dealmoon 커뮤니티 정리글"
           },
           "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "APCF 社区活动日历：12月13日梁杰财追思会",
+            "en": "APCF community calendar: Dec 13 vigil for Jacky Liang",
+            "ko": "APCF 지역 행사 달력: 12월 13일 재키 량 추모회"
+          },
+          "site": {
+            "zh": "Asian Pacific Community Fund",
+            "en": "Asian Pacific Community Fund",
+            "ko": "Asian Pacific Community Fund"
+          },
+          "href": "https://www.apcf.org/apcf-events"
         }
       ]
     },
@@ -5679,6 +5771,39 @@
             "ko": "현장 참석; 출발 전 주최 측 최신 공지 확인"
           },
           "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "Johns Creek 和平声援集会（北郊中午场）",
+            "en": "Johns Creek peaceful solidarity rally (north suburbs, midday)",
+            "ko": "Johns Creek 평화 연대 집회(북부 교외 낮 집회)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00–13:30（ET）",
+            "en": "12:00–13:30 (ET)",
+            "ko": "12:00–13:30(ET)"
+          },
+          "venue": {
+            "zh": "Johns Creek：GA-141 与 McGinnis Ferry Rd 交叉口南侧人行道（H Mart 附近）",
+            "en": "Johns Creek: south sidewalk at GA-141 and McGinnis Ferry Rd (near H Mart)",
+            "ko": "Johns Creek: GA-141과 McGinnis Ferry Rd 교차로 남쪽 인도(H Mart 근처)"
+          },
+          "org": {
+            "zh": "大亚特兰大华人社区",
+            "en": "Greater Atlanta Chinese community",
+            "ko": "애틀랜타 광역 중국계 커뮤니티"
+          },
+          "join": {
+            "zh": "已举行",
+            "en": "Held",
+            "ko": "진행됨"
+          },
+          "kind": "held"
         }
       ],
       "sources": [
@@ -5720,6 +5845,19 @@
             "ko": "Threads 공개 게시물(한국 매체)"
           },
           "href": "https://www.threads.com/@k_voice_today/post/Dgy9J26gGRI"
+        },
+        {
+          "title": {
+            "zh": "亚特兰大生活网：12月12日大亚特兰大两场活动指南（含 Johns Creek）",
+            "en": "Atlanta Chinese Life: guide to the two Dec 12 events in Greater Atlanta (incl. Johns Creek)",
+            "ko": "애틀랜타 생활망: 12월 12일 애틀랜타 광역 두 행사 안내(Johns Creek 포함)"
+          },
+          "site": {
+            "zh": "亚特兰大生活网",
+            "en": "atlanta.americachineselife.com",
+            "ko": "atlanta.americachineselife.com"
+          },
+          "href": "https://atlanta.americachineselife.com/?s=%E6%A2%81%E6%9D%B0%E8%B4%A2"
         }
       ]
     },
@@ -9922,9 +10060,9 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "时间待公布",
-            "en": "Time TBA",
-            "ko": "시간 미공개"
+            "zh": "12:00–15:00（AST）",
+            "en": "12:00–15:00 (AST)",
+            "ko": "12:00–15:00(AST)"
           },
           "venue": {
             "zh": "Grafton Street Park，1522 Grafton St, Halifax, NS B3J 3P9",
@@ -10969,6 +11107,73 @@
             "en": "Shared by readers (Instagram/Threads comments or DMs)",
             "ko": "독자 제보(Instagram/Threads 댓글 또는 DM)"
           }
+        }
+      ]
+    },
+    {
+      "id": "melbourne",
+      "name": {
+        "zh": "墨尔本",
+        "en": "Melbourne",
+        "ko": "멜버른"
+      },
+      "country": {
+        "zh": "澳大利亚",
+        "en": "Australia",
+        "ko": "호주"
+      },
+      "region": "oc",
+      "lat": -37.81,
+      "lng": 144.96,
+      "kind": "held",
+      "events": [
+        {
+          "title": {
+            "zh": "声援梁杰财集会",
+            "en": "Solidarity rally for Jacky Liang",
+            "ko": "재키 량 연대 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "下午（具体时间见海报）",
+            "en": "Afternoon (see poster for exact time)",
+            "ko": "오후(정확한 시간은 포스터 참조)"
+          },
+          "venue": {
+            "zh": "地点未在文字中公布（见公开帖海报）",
+            "en": "Venue not given in text (see poster in the public post)",
+            "ko": "장소 텍스트 미공개(공개 게시물 포스터 참조)"
+          },
+          "org": {
+            "zh": "当地华人社区",
+            "en": "Local Chinese community",
+            "ko": "현지 중국계 커뮤니티"
+          },
+          "join": {
+            "zh": "已举行",
+            "en": "Held",
+            "ko": "진행됨"
+          },
+          "kind": "held"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Threads 公开帖：今天下午墨尔本声援集会",
+            "en": "Public Threads post: Melbourne solidarity rally this afternoon",
+            "ko": "Threads 공개 게시물: 오늘 오후 멜버른 연대 집회"
+          },
+          "site": {
+            "zh": "Threads 公开帖",
+            "en": "Public Threads post",
+            "ko": "Threads 공개 게시물"
+          },
+          "href": "https://www.threads.com/@bibliography_138/post/Dg2rjUjEzcC"
         }
       ]
     }
@@ -12416,6 +12621,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-12 20:27（柏林时间）",
+        "en": "2026-12-12 20:27 (Berlin time)",
+        "ko": "2026-12-12 20:27(베를린 시간)"
+      },
+      "zh": "新增墨尔本（澳大利亚）12月12日下午声援集会（据 Threads 公开帖）；洛杉矶新增 12月13日（日）16:00 洛杉矶州立历史公园社区烛光追思会；亚特兰大补充 12月12日 Johns Creek 中午场（已举行）；华盛顿 DC 补充 12月12日林肯纪念堂另一场集会；哈利法克斯 12/12 时间定为 12:00–15:00（AST，网友提供）。GoFundMe 更新为 $12,189,543，共 158,341 位捐款人。",
+      "en": "Added a Dec 12 afternoon solidarity rally in Melbourne, Australia (per a public Threads post); Los Angeles adds a community vigil on Sun, Dec 13, 16:00 at Los Angeles State Historic Park; Atlanta adds the Dec 12 midday Johns Creek rally (held); Washington, DC adds a separate Dec 12 gathering at the Lincoln Memorial; Halifax Dec 12 time set to 12:00–15:00 AST (reader-provided). GoFundMe updated to $12,189,543 from 158,341 donors.",
+      "ko": "호주 멜버른 12월 12일 오후 연대 집회 추가(Threads 공개 게시물 기준); 로스앤젤레스에 12월 13일(일) 16:00 Los Angeles State Historic Park 지역사회 촛불 추모회 추가; 애틀랜타에 12월 12일 Johns Creek 낮 집회(진행됨) 추가; 워싱턴 DC에 12월 12일 링컨 기념관 별도 모임 추가; 핼리팩스 12/12 시간 12:00–15:00 AST로 확정(독자 제보). GoFundMe 모금액 $12,189,543, 기부자 158,341명으로 업데이트.",
+      "brief": {
+        "zh": "新增墨尔本集会与洛杉矶12/13烛光追思会",
+        "en": "Melbourne rally added; LA vigil on Dec 13",
+        "ko": "멜버른 집회 추가; LA 12/13 촛불 추모회"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-12 12:00（柏林时间）",
