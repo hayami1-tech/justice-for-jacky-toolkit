@@ -7424,6 +7424,146 @@
       ]
     },
     {
+      "id": "helsinki",
+      "name": {
+        "zh": "赫尔辛基",
+        "en": "Helsinki",
+        "ko": "헬싱키"
+      },
+      "country": {
+        "zh": "芬兰",
+        "en": "Finland",
+        "ko": "핀란드"
+      },
+      "region": "eu",
+      "lat": 60.1676,
+      "lng": 24.954,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "Stop Asian Hate · 赫尔辛基和平声援游行",
+            "en": "Stop Asian Hate · Helsinki Peace March",
+            "ko": "Stop Asian Hate · 헬싱키 평화 연대 행진"
+          },
+          "date": {
+            "zh": "12月19日（六）",
+            "en": "Sat, Dec 19",
+            "ko": "12월 19일(토)"
+          },
+          "time": {
+            "zh": "13:00 集合 · 16:00 结束（赫尔辛基当地时间）",
+            "en": "Gather at 13:00 · End at 16:00 (Helsinki local time)",
+            "ko": "13:00 집결 · 16:00 종료(헬싱키 현지 시간)"
+          },
+          "venue": {
+            "zh": "Kauppatori（赫尔辛基集市广场） → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori（市民广场）",
+            "en": "Kauppatori (Helsinki Market Square) → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori (Citizens’ Square)",
+            "ko": "Kauppatori(헬싱키 마켓 광장) → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Mannerheimintie → Kansalaistori(시민 광장)"
+          },
+          "org": {
+            "zh": "民间志愿者自发组织",
+            "en": "Independently organized by community volunteers",
+            "ko": "시민 자원봉사자들이 자발적으로 주최"
+          },
+          "join": {
+            "zh": "欢迎所有人参加，无需报名，直接到场即可。建议扫描活动海报上的二维码加入 WhatsApp 群。",
+            "en": "Everyone is welcome. No registration is required. Come directly to the meeting point. We recommend scanning the QR code on the poster to join the WhatsApp group.",
+            "ko": "누구나 사전 신청 없이 집결 장소로 바로 오시면 됩니다. 행사 포스터의 QR 코드를 스캔해 WhatsApp 단체 채팅방에 참여하시기를 권합니다."
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "具体集合位置及最新活动安排请关注 WhatsApp 群内通知。",
+            "en": "Check the WhatsApp group for the exact meeting spot and the latest event updates.",
+            "ko": "정확한 집결 위치와 최신 행사 일정은 WhatsApp 단체 채팅방 공지를 확인해 주세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "发起人确认已向当地警方报备",
+            "en": "The organizer confirmed that local police have been notified",
+            "ko": "주최자에 따르면 현지 경찰에 행진 신고를 마쳤습니다"
+          },
+          "site": {
+            "zh": "WhatsApp 群内通知",
+            "en": "WhatsApp group update",
+            "ko": "WhatsApp 단체 채팅방 공지"
+          }
+        },
+        {
+          "title": {
+            "zh": "活动海报 · 扫码加入 WhatsApp 群",
+            "en": "March poster · Scan to join the WhatsApp group",
+            "ko": "행진 포스터 · QR 코드로 WhatsApp 그룹 참여"
+          },
+          "site": {
+            "zh": "发起人提供 · 点击查看原图",
+            "en": "Provided by the organizer · Open full image",
+            "ko": "주최자 제공 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/poster.png",
+          "preview": "image",
+          "portrait": true
+        },
+        {
+          "title": {
+            "zh": "游行路线图 · Kauppatori → Kansalaistori",
+            "en": "March route · Kauppatori → Kansalaistori",
+            "ko": "행진 경로 · Kauppatori → Kansalaistori"
+          },
+          "site": {
+            "zh": "发起人提供 · 点击查看原图",
+            "en": "Provided by the organizer · Open full image",
+            "ko": "주최자 제공 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/route.png",
+          "preview": "image"
+        },
+        {
+          "title": {
+            "zh": "中文倡议海报 · 请行动，请发声！",
+            "en": "Chinese poster · Take action, speak up!",
+            "ko": "중국어 호소문 · 행동하고 목소리를 내 주세요!"
+          },
+          "site": {
+            "zh": "含 WhatsApp 群二维码 · 点击查看原图",
+            "en": "WhatsApp group QR code · Open full image",
+            "ko": "WhatsApp 그룹 QR 코드 포함 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/statement-zh.png",
+          "preview": "image",
+          "portrait": true,
+          "alt": {
+            "zh": "海报呼吁悼念受害者、反对种族歧视，并邀请大家参与志愿服务、分享经历、提供物资或转发海报。",
+            "en": "The poster calls for solidarity against racism and invites people to volunteer, share their experiences, lend equipment, donate supplies or share the poster.",
+            "ko": "인종차별에 반대하고 희생자를 추모하며 자원봉사, 경험 공유, 물품 지원이나 포스터 공유로 참여해 달라는 호소문입니다."
+          }
+        },
+        {
+          "title": {
+            "zh": "英文倡议海报 · We Will Not Stay Silent",
+            "en": "English poster · We Will Not Stay Silent",
+            "ko": "영어 호소문 · We Will Not Stay Silent"
+          },
+          "site": {
+            "zh": "含 WhatsApp 群二维码 · 点击查看原图",
+            "en": "WhatsApp group QR code · Open full image",
+            "ko": "WhatsApp 그룹 QR 코드 포함 · 원본 이미지 보기"
+          },
+          "href": "assets/helsinki-2026-12-19/statement-en.png",
+          "preview": "image",
+          "portrait": true,
+          "alt": {
+            "zh": "海报呼吁在芬兰共同悼念受害者、反对暴力与种族歧视。可协助筹备和现场协调，或提供音响、饮用水和标语制作材料。",
+            "en": "The poster invites everyone in Finland to mourn the victim and speak out against violence and racism. Participants can help organize the march or provide sound equipment, water and sign-making materials.",
+            "ko": "핀란드에서 함께 희생자를 추모하고 폭력과 인종차별에 반대하자는 호소문입니다. 행사 준비와 현장 진행을 돕거나 음향 장비, 식수, 피켓 재료를 지원할 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
       "id": "frankfurt",
       "name": {
         "zh": "法兰克福",
