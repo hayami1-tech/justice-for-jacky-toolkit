@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月12日 12:00（柏林时间 CET）",
-    "en": "Last updated: Dec 12, 2026 12:00 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 12일 12:00(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月13日 20:19（柏林时间 CET）",
+    "en": "Last updated: Dec 13, 2026 20:19 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 13일 20:19(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 12041113,
+    "amount": 12330472,
     "currency": "USD",
-    "donors": 156605,
-    "asOf": "2026-12-12 12:00",
+    "donors": 160038,
+    "asOf": "2026-12-13 20:19",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe campaign page (raised 12041113 USD, 156605 donations), read 2026-12-12 12:00 Berlin time",
+    "source": "GoFundMe campaign page (raised 12330472 USD, 160038 donations), read 2026-12-13 20:19 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -1390,6 +1390,39 @@
             "en": "Location changed: moved from the Lincoln Memorial to the North Washington Monument Grounds",
             "ko": "장소 변경: 링컨 기념관에서 워싱턴 기념탑 북쪽 부지로 이동"
           }
+        },
+        {
+          "title": {
+            "zh": "12/12 另一场社区集会（林肯纪念堂）",
+            "en": "Separate 12/12 community gathering (Lincoln Memorial)",
+            "ko": "12/12 별도 지역사회 모임(링컨 기념관)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:00–16:00（ET）",
+            "en": "13:00–16:00 (ET)",
+            "ko": "13:00–16:00(ET)"
+          },
+          "venue": {
+            "zh": "林肯纪念堂 Lincoln Memorial",
+            "en": "Lincoln Memorial",
+            "ko": "링컨 기념관"
+          },
+          "org": {
+            "zh": "民间自发（公开帖称“不设大舞台”）",
+            "en": "Grassroots (public post says \"no big stage\")",
+            "ko": "자발적 시민 모임(공개 게시물: \"큰 무대 없음\")"
+          },
+          "join": {
+            "zh": "现场参加；出发前以公开帖最新通知为准",
+            "en": "Attend in person; check the public post for the latest notice",
+            "ko": "현장 참석; 출발 전 공개 게시물 최신 공지 확인"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1431,6 +1464,19 @@
             "ko": "X · UCA 공식 계정"
           },
           "href": "https://x.com/ucasocial/status/2130011776079282238"
+        },
+        {
+          "title": {
+            "zh": "Threads 公开帖：12/12 林肯纪念堂集会",
+            "en": "Public Threads post: 12/12 gathering at the Lincoln Memorial",
+            "ko": "Threads 공개 게시물: 12/12 링컨 기념관 모임"
+          },
+          "site": {
+            "zh": "Threads 公开帖",
+            "en": "Public Threads post",
+            "ko": "Threads 공개 게시물"
+          },
+          "href": "https://www.threads.com/@swingtoperfect/post/Dg1f4U7G-oq"
         }
       ]
     },
@@ -2348,6 +2394,39 @@
             "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
           "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "社区烛光追思会：纪念梁杰财",
+            "en": "Community vigil in loving memory of Jie Cai \"Jacky\" Liang",
+            "ko": "재키 량 추모 지역사회 촛불 추모회"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "16:00 集合 · 16:30 追思仪式 · 17:30 结束（PT）",
+            "en": "16:00 gathering · 16:30 memorial program · ends 17:30 (PT)",
+            "ko": "16:00 집결 · 16:30 추모 프로그램 · 17:30 종료(PT)"
+          },
+          "venue": {
+            "zh": "洛杉矶州立历史公园 Los Angeles State Historic Park，900 N Broadway（地铁 A 线 Chinatown 站）",
+            "en": "Los Angeles State Historic Park, 900 N Broadway (Metro A Line, Chinatown Station)",
+            "ko": "Los Angeles State Historic Park, 900 N Broadway(메트로 A선 Chinatown역)"
+          },
+          "org": {
+            "zh": "列于南加州亚太社区基金会（APCF）社区活动日历",
+            "en": "Listed on the Asian Pacific Community Fund (APCF) community events calendar",
+            "ko": "남가주 아시아태평양 커뮤니티 기금(APCF) 지역 행사 달력에 등재"
+          },
+          "join": {
+            "zh": "现场参加；现场有停车位，另可停 Blossom Plaza（LADOT 757 号停车场）",
+            "en": "Attend in person; onsite parking, plus Blossom Plaza (LADOT Lot 757)",
+            "ko": "현장 참석; 현장 주차 가능, Blossom Plaza(LADOT 757번 주차장)도 이용 가능"
+          },
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -2402,6 +2481,19 @@
             "ko": "Dealmoon 커뮤니티 정리글"
           },
           "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "APCF 社区活动日历：12月13日梁杰财追思会",
+            "en": "APCF community calendar: Dec 13 vigil for Jacky Liang",
+            "ko": "APCF 지역 행사 달력: 12월 13일 재키 량 추모회"
+          },
+          "site": {
+            "zh": "Asian Pacific Community Fund",
+            "en": "Asian Pacific Community Fund",
+            "ko": "Asian Pacific Community Fund"
+          },
+          "href": "https://www.apcf.org/apcf-events"
         }
       ]
     },
@@ -3942,7 +4034,7 @@
       "region": "uk",
       "lat": 51.511,
       "lng": -0.131,
-      "kind": "upcoming",
+      "kind": "held",
       "events": [
         {
           "title": {
@@ -3975,15 +4067,24 @@
             "en": "Join the WhatsApp group linked below for updates or to volunteer",
             "ko": "아래 WhatsApp 그룹에 가입해 업데이트를 받거나 자원봉사 신청"
           },
-          "kind": "upcoming",
+          "kind": "held",
           "note": {
-            "zh": "12月7日已向警方报备；新路线起终点已由公开报道确认（美国大使馆 → Richmond Terrace），沿途街道尚未公布，以 WhatsApp 群通知为准；主办方正在招募纠察、路线引导和急救志愿者",
-            "en": "Police were notified on Dec 7; the new start and end points are now confirmed by public reports (US Embassy → Richmond Terrace); the streets along the route have not been published yet, so follow notices in the WhatsApp group; organizers are recruiting stewards, route marshals and first aiders",
-            "ko": "12월 7일 경찰에 신고 완료; 새 경로의 출발·도착 지점이 공개 보도로 확인됨(미국 대사관 → Richmond Terrace); 중간 경로는 아직 공개되지 않았으니 WhatsApp 그룹 공지 확인; 주최 측이 질서 요원, 경로 안내, 응급 처치 자원봉사자를 모집 중"
+            "zh": "已举行：据 CGTN Europe 报道，数千人参加。",
+            "en": "Held: per CGTN Europe, thousands took part.",
+            "ko": "진행됨: CGTN Europe에 따르면 수천 명이 참가했습니다."
           }
         }
       ],
       "sources": [
+        {
+          "title": {
+            "zh": "CGTN Europe：伦敦数千人悼念梁杰财",
+            "en": "CGTN Europe: thousands in London mourn Jacky Liang",
+            "ko": "CGTN Europe: 런던서 수천 명 재키 량 추모"
+          },
+          "site": "X · CGTN Europe",
+          "href": "https://x.com/CGTNEurope/status/2132188911803957336"
+        },
         {
           "title": {
             "zh": "伦敦、曼彻斯特 12月13日悼念活动（起终点与时间）",
@@ -5679,6 +5780,39 @@
             "ko": "현장 참석; 출발 전 주최 측 최신 공지 확인"
           },
           "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "Johns Creek 和平声援集会（北郊中午场）",
+            "en": "Johns Creek peaceful solidarity rally (north suburbs, midday)",
+            "ko": "Johns Creek 평화 연대 집회(북부 교외 낮 집회)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00–13:30（ET）",
+            "en": "12:00–13:30 (ET)",
+            "ko": "12:00–13:30(ET)"
+          },
+          "venue": {
+            "zh": "Johns Creek：GA-141 与 McGinnis Ferry Rd 交叉口南侧人行道（H Mart 附近）",
+            "en": "Johns Creek: south sidewalk at GA-141 and McGinnis Ferry Rd (near H Mart)",
+            "ko": "Johns Creek: GA-141과 McGinnis Ferry Rd 교차로 남쪽 인도(H Mart 근처)"
+          },
+          "org": {
+            "zh": "大亚特兰大华人社区",
+            "en": "Greater Atlanta Chinese community",
+            "ko": "애틀랜타 광역 중국계 커뮤니티"
+          },
+          "join": {
+            "zh": "已举行",
+            "en": "Held",
+            "ko": "진행됨"
+          },
+          "kind": "held"
         }
       ],
       "sources": [
@@ -5720,6 +5854,19 @@
             "ko": "Threads 공개 게시물(한국 매체)"
           },
           "href": "https://www.threads.com/@k_voice_today/post/Dgy9J26gGRI"
+        },
+        {
+          "title": {
+            "zh": "亚特兰大生活网：12月12日大亚特兰大两场活动指南（含 Johns Creek）",
+            "en": "Atlanta Chinese Life: guide to the two Dec 12 events in Greater Atlanta (incl. Johns Creek)",
+            "ko": "애틀랜타 생활망: 12월 12일 애틀랜타 광역 두 행사 안내(Johns Creek 포함)"
+          },
+          "site": {
+            "zh": "亚特兰大生活网",
+            "en": "atlanta.americachineselife.com",
+            "ko": "atlanta.americachineselife.com"
+          },
+          "href": "https://atlanta.americachineselife.com/?s=%E6%A2%81%E6%9D%B0%E8%B4%A2"
         }
       ]
     },
@@ -10048,7 +10195,7 @@
       "region": "na",
       "lat": 44.649,
       "lng": -63.575,
-      "kind": "upcoming",
+      "kind": "held",
       "events": [
         {
           "title": {
@@ -10062,9 +10209,9 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "时间待公布",
-            "en": "Time TBA",
-            "ko": "시간 미공개"
+            "zh": "12:00–15:00（AST）",
+            "en": "12:00–15:00 (AST)",
+            "ko": "12:00–15:00(AST)"
           },
           "venue": {
             "zh": "Grafton Street Park，1522 Grafton St, Halifax, NS B3J 3P9",
@@ -10081,11 +10228,11 @@
             "en": "Attend in person; check the local organizer's latest notice before you go",
             "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "upcoming",
+          "kind": "held",
           "note": {
-            "zh": "网友提供：因市政府指出场地与先前的预订冲突，活动改到 Grafton Street Park。时间尚未公布，出发前请以主办方最新通知为准。",
-            "en": "Reader-provided: the event moved to Grafton Street Park because the city flagged a conflict with an earlier booking. The time has not been announced; check the organizers' latest notice before you go.",
-            "ko": "독자 제보: 시 당국이 기존 예약과 겹친다고 알려 행사가 Grafton Street Park로 옮겨졌습니다. 시간은 아직 공개되지 않았으니 출발 전 주최 측 최신 공지를 확인하세요."
+            "zh": "已举行：网友提供，约 300 人参加，时间未变（12:00–15:00 AST），地点为 Grafton Street Park。",
+            "en": "Held: reader-provided, about 300 people attended; time unchanged (12:00–15:00 AST) at Grafton Street Park.",
+            "ko": "진행됨: 독자 제보, 약 300명 참가; 시간 변동 없음(12:00–15:00 AST), 장소 Grafton Street Park."
           }
         }
       ],
@@ -11111,6 +11258,335 @@
           }
         }
       ]
+    },
+    {
+      "id": "melbourne",
+      "name": {
+        "zh": "墨尔本",
+        "en": "Melbourne",
+        "ko": "멜버른"
+      },
+      "country": {
+        "zh": "澳大利亚",
+        "en": "Australia",
+        "ko": "호주"
+      },
+      "region": "oc",
+      "lat": -37.81,
+      "lng": 144.96,
+      "kind": "held",
+      "events": [
+        {
+          "title": {
+            "zh": "声援梁杰财集会",
+            "en": "Solidarity rally for Jacky Liang",
+            "ko": "재키 량 연대 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "下午（具体时间见海报）",
+            "en": "Afternoon (see poster for exact time)",
+            "ko": "오후(정확한 시간은 포스터 참조)"
+          },
+          "venue": {
+            "zh": "地点未在文字中公布（见公开帖海报）",
+            "en": "Venue not given in text (see poster in the public post)",
+            "ko": "장소 텍스트 미공개(공개 게시물 포스터 참조)"
+          },
+          "org": {
+            "zh": "当地华人社区",
+            "en": "Local Chinese community",
+            "ko": "현지 중국계 커뮤니티"
+          },
+          "join": {
+            "zh": "已举行",
+            "en": "Held",
+            "ko": "진행됨"
+          },
+          "kind": "held"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Threads 公开帖：今天下午墨尔本声援集会",
+            "en": "Public Threads post: Melbourne solidarity rally this afternoon",
+            "ko": "Threads 공개 게시물: 오늘 오후 멜버른 연대 집회"
+          },
+          "site": {
+            "zh": "Threads 公开帖",
+            "en": "Public Threads post",
+            "ko": "Threads 공개 게시물"
+          },
+          "href": "https://www.threads.com/@bibliography_138/post/Dg2rjUjEzcC"
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "name": {
+        "zh": "维多利亚（不列颠哥伦比亚）",
+        "en": "Victoria, BC",
+        "ko": "빅토리아(브리티시컬럼비아)"
+      },
+      "country": {
+        "zh": "加拿大",
+        "en": "Canada",
+        "ko": "캐나다"
+      },
+      "region": "na",
+      "lat": 48.428,
+      "lng": -123.365,
+      "kind": "upcoming",
+      "events": [
+        {
+          "kind": "upcoming",
+          "title": {
+            "zh": "沉痛悼念梁杰财：维多利亚悼念集会与和平游行",
+            "en": "Vigil to honour Jacky Liang and peaceful march",
+            "ko": "재키 량 추모 집회 및 평화 행진"
+          },
+          "date": {
+            "zh": "12月14日（一）",
+            "en": "Mon, Dec 14",
+            "ko": "12월 14일(월)"
+          },
+          "time": {
+            "zh": "12:00–13:00（PT）",
+            "en": "12:00–13:00 (PT)",
+            "ko": "12:00–13:00(PT)"
+          },
+          "venue": {
+            "zh": "Centennial Square，维多利亚",
+            "en": "Centennial Square, Victoria",
+            "ko": "Centennial Square, 빅토리아"
+          },
+          "org": {
+            "zh": "加拿大总支部青年会（Threads 公开帐号）",
+            "en": "Chinese Youth Association, Canada branch (public Threads account)",
+            "ko": "캐나다 총지부 청년회(Threads 공개 계정)"
+          },
+          "join": {
+            "zh": "欢迎所有人现场参加；出发前以主办方最新通知为准",
+            "en": "Everyone welcome; check the organizer’s latest notice before you go",
+            "ko": "누구나 참여 가능; 출발 전 주최 측 최신 공지 확인"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Threads 公开帖：维多利亚悼念集会与和平游行",
+            "en": "Public Threads post: Victoria vigil and peaceful march",
+            "ko": "Threads 공개 게시물: 빅토리아 추모 집회·평화 행진"
+          },
+          "site": "Threads",
+          "href": "https://www.threads.com/@cnlcyacanada/post/Dg5mn9CINRz"
+        }
+      ]
+    },
+    {
+      "id": "madisonheights",
+      "name": {
+        "zh": "麦迪逊海茨（密歇根）",
+        "en": "Madison Heights, MI",
+        "ko": "매디슨하이츠(미시간)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.486,
+      "lng": -83.105,
+      "kind": "upcoming",
+      "events": [
+        {
+          "kind": "upcoming",
+          "title": {
+            "zh": "梁杰财社区烛光悼念会",
+            "en": "Community candlelight memorial for Jacky Liang",
+            "ko": "재키 량 지역사회 촛불 추모회"
+          },
+          "date": {
+            "zh": "12月17日（四）",
+            "en": "Thu, Dec 17",
+            "ko": "12월 17일(목)"
+          },
+          "time": {
+            "zh": "18:30–20:00（ET，18:00 开门）",
+            "en": "18:30–20:00 (ET; doors open 18:00)",
+            "ko": "18:30–20:00(ET, 18:00 입장)"
+          },
+          "venue": {
+            "zh": "ACA 华人社区中心，32585 Concord Dr., Madison Heights, MI 48071",
+            "en": "ACA Chinese Community Center, 32585 Concord Dr., Madison Heights, MI 48071",
+            "ko": "ACA 중국계 커뮤니티 센터, 32585 Concord Dr., Madison Heights, MI 48071"
+          },
+          "org": {
+            "zh": "Association of Chinese Americans（ACA）",
+            "en": "Association of Chinese Americans (ACA)",
+            "ko": "Association of Chinese Americans(ACA)"
+          },
+          "join": {
+            "zh": "现场参加；与 12月12日底特律市中心集会为不同活动",
+            "en": "Attend in person; separate from the Dec 12 downtown Detroit gathering",
+            "ko": "현장 참석; 12월 12일 디트로이트 도심 집회와 별개 행사"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Chinese Lives Matter 活动汇总页",
+            "en": "Chinese Lives Matter events list",
+            "ko": "Chinese Lives Matter 행사 목록"
+          },
+          "site": "chineselivesmatter.life",
+          "href": "https://chineselivesmatter.life/events/"
+        }
+      ]
+    },
+    {
+      "id": "oslo",
+      "name": {
+        "zh": "奥斯陆",
+        "en": "Oslo",
+        "ko": "오슬로"
+      },
+      "country": {
+        "zh": "挪威",
+        "en": "Norway",
+        "ko": "노르웨이"
+      },
+      "region": "eu",
+      "lat": 59.913,
+      "lng": 10.739,
+      "kind": "unconfirmed",
+      "events": [
+        {
+          "kind": "unconfirmed",
+          "title": {
+            "zh": "挪威议会外悼念集会",
+            "en": "Memorial gathering outside the Norwegian Parliament",
+            "ko": "노르웨이 의회 앞 추모 모임"
+          },
+          "date": {
+            "zh": "12月16日（三）",
+            "en": "Wed, Dec 16",
+            "ko": "12월 16일(수)"
+          },
+          "time": {
+            "zh": "15:30（当地时间）",
+            "en": "15:30 (local time)",
+            "ko": "15:30(현지 시간)"
+          },
+          "venue": {
+            "zh": "Eidsvolls plass",
+            "en": "Eidsvolls plass",
+            "ko": "Eidsvolls plass"
+          },
+          "org": {
+            "zh": "待公布",
+            "en": "To be announced",
+            "ko": "추후 공지"
+          },
+          "join": {
+            "zh": "出发前请在当地核实",
+            "en": "Check locally before you go",
+            "ko": "출발 전 현지 확인"
+          },
+          "note": {
+            "zh": "待确认：仅见于活动汇总网站，暂无主办方公开通知",
+            "en": "Unconfirmed: listed only on an events aggregator; no public organizer announcement yet",
+            "ko": "확인 대기: 행사 모음 사이트에만 등재, 주최 측 공개 공지 없음"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Chinese Lives Matter 活动汇总页",
+            "en": "Chinese Lives Matter events list",
+            "ko": "Chinese Lives Matter 행사 목록"
+          },
+          "site": "chineselivesmatter.life",
+          "href": "https://chineselivesmatter.life/events/"
+        }
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": {
+        "zh": "马德里",
+        "en": "Madrid",
+        "ko": "마드리드"
+      },
+      "country": {
+        "zh": "西班牙",
+        "en": "Spain",
+        "ko": "스페인"
+      },
+      "region": "eu",
+      "lat": 40.417,
+      "lng": -3.704,
+      "kind": "unconfirmed",
+      "events": [
+        {
+          "kind": "unconfirmed",
+          "title": {
+            "zh": "梁杰财悼念集会",
+            "en": "Memorial gathering for Jacky Liang",
+            "ko": "재키 량 추모 모임"
+          },
+          "date": {
+            "zh": "12月20日（日）",
+            "en": "Sun, Dec 20",
+            "ko": "12월 20일(일)"
+          },
+          "time": {
+            "zh": "16:00–18:00（当地时间）",
+            "en": "16:00–18:00 (local time)",
+            "ko": "16:00–18:00(현지 시간)"
+          },
+          "venue": {
+            "zh": "太阳门广场（Puerta del Sol）",
+            "en": "Puerta del Sol",
+            "ko": "푸에르타 델 솔"
+          },
+          "org": {
+            "zh": "待公布",
+            "en": "To be announced",
+            "ko": "추후 공지"
+          },
+          "join": {
+            "zh": "出发前请在当地核实",
+            "en": "Check locally before you go",
+            "ko": "출발 전 현지 확인"
+          },
+          "note": {
+            "zh": "待确认：仅见于活动汇总网站，暂无主办方公开通知",
+            "en": "Unconfirmed: listed only on an events aggregator; no public organizer announcement yet",
+            "ko": "확인 대기: 행사 모음 사이트에만 등재, 주최 측 공개 공지 없음"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Chinese Lives Matter 活动汇总页",
+            "en": "Chinese Lives Matter events list",
+            "ko": "Chinese Lives Matter 행사 목록"
+          },
+          "site": "chineselivesmatter.life",
+          "href": "https://chineselivesmatter.life/events/"
+        }
+      ]
     }
   ],
   "footer": {
@@ -11903,18 +12379,27 @@
                 "en": "Dec 13",
                 "ko": "12월 13일"
               },
-              "status": "plan",
+              "status": "ok",
               "title": {
-                "zh": "伦敦和平悼念游行",
-                "en": "London peaceful memorial march",
-                "ko": "런던 평화 추모 행진"
+                "zh": "伦敦和平悼念游行（已举行）",
+                "en": "London peaceful memorial march (held)",
+                "ko": "런던 평화 추모 행진(진행됨)"
               },
               "text": {
-                "zh": "发起人已向警方报备，路线可能变更，以 WhatsApp 群内通知为准。",
-                "en": "The organizer has notified the police; the route may change, so follow notices in the WhatsApp group.",
-                "ko": "발의자가 경찰에 신고했으며 경로는 바뀔 수 있으니 WhatsApp 그룹 공지를 확인하세요."
+                "zh": "12月13日（日）游行从美国驻英大使馆走到白厅，据 CGTN Europe 报道数千人参加，悼念梁杰财并呼吁终结反亚裔仇恨。",
+                "en": "On Sun, Dec 13 the march went from the US Embassy to Whitehall; CGTN Europe reported thousands taking part to mourn Jacky Liang and call for an end to anti-Asian hate.",
+                "ko": "12월 13일(일) 행진은 주영 미국대사관에서 화이트홀까지 이어졌으며, CGTN Europe에 따르면 수천 명이 참가해 재키 량을 추모하고 반아시아 혐오 종식을 촉구했습니다."
               },
               "links": [
+                {
+                  "title": {
+                    "zh": "CGTN Europe：伦敦数千人悼念梁杰财",
+                    "en": "CGTN Europe: thousands in London mourn Jacky Liang",
+                    "ko": "CGTN Europe: 런던서 수천 명 재키 량 추모"
+                  },
+                  "site": "X · CGTN Europe",
+                  "href": "https://x.com/CGTNEurope/status/2132188911803957336"
+                },
                 {
                   "title": {
                     "zh": "倫敦擬12月13日辦聲援遊行",
@@ -11968,11 +12453,20 @@
                 "ko": "뉴욕 장례식(예정)"
               },
               "text": {
-                "zh": "据家属律师和南方日报报道，葬礼预计 12月18日在纽约举行，梁杰财的儿子、兄弟等亲属将赴美出席。",
-                "en": "Per the family’s lawyer and a Nanfang Daily report, the funeral is expected in New York on Dec 18; his son, brothers and other relatives will travel to attend.",
-                "ko": "유족 변호사와 난팡일보 보도에 따르면 장례식은 12월 18일 뉴욕에서 열릴 예정이며 아들·형제 등 친척이 참석차 미국으로 갑니다."
+                "zh": "葬礼暂定 12月18日（周五）在布鲁克林万寿殡仪馆举行；纽约恩平同乡会称将按传统习俗隆重送别。梁杰财的儿子、兄弟等约 14 位亲属已抵达纽约。",
+                "en": "The funeral is tentatively set for Fri, Dec 18 at a Brooklyn funeral home (万寿殡仪馆); the NY Enping association says it will follow traditional customs. About 14 relatives, including his son and brothers, have arrived in New York.",
+                "ko": "장례식은 12월 18일(금) 브루클린의 한 장례식장(万寿殡仪馆)에서 열릴 예정이며, 뉴욕 언핑 동향회는 전통 관습에 따라 치른다고 밝혔습니다. 아들·형제 등 친척 약 14명이 뉴욕에 도착했습니다."
               },
               "links": [
+                {
+                  "title": {
+                    "zh": "梁杰财葬礼18日举行（澎湃新闻）",
+                    "en": "Funeral set for Dec 18 (The Paper, Chinese)",
+                    "ko": "장례식 18일 거행(펑파이신문, 중국어)"
+                  },
+                  "site": "thepaper.cn",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34687456"
+                },
                 {
                   "title": {
                     "zh": "Funeral set for slain Chinese chef as relatives head to New York",
@@ -12556,6 +13050,36 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-13 20:19（柏林时间）",
+        "en": "2026-12-13 20:19 (Berlin time)",
+        "ko": "2026-12-13 20:19(베를린 시간)"
+      },
+      "zh": "新增加拿大维多利亚 12月14日（一）12:00 Centennial Square 悼念集会与和平游行（据 Threads 公开帖）；新增密歇根麦迪逊海茨 12月17日（四）18:30 ACA 华人社区中心烛光悼念会；新增奥斯陆 12月16日、马德里 12月20日两场悼念集会（待确认）。伦敦 12月13日游行已举行，据 CGTN Europe 数千人参加；哈利法克斯 12/12 活动已举行（约 300 人，网友提供）。关键事件：葬礼暂定 12月18日在布鲁克林万寿殡仪馆举行。GoFundMe 更新为 $12,330,472，共 160,038 笔。",
+      "en": "Added a vigil and peaceful march in Victoria, BC on Mon, Dec 14, 12:00 at Centennial Square (per a public Threads post); added a candlelight memorial in Madison Heights, MI on Thu, Dec 17, 18:30 at the ACA Chinese Community Center; added gatherings in Oslo (Dec 16) and Madrid (Dec 20), both unconfirmed. The Dec 13 London march has been held, with thousands taking part per CGTN Europe; the Dec 12 Halifax event was held (about 300 people, reader-provided). Key events: the funeral is tentatively set for Dec 18 at a Brooklyn funeral home. GoFundMe updated to $12,330,472 from 160,038 donations.",
+      "ko": "캐나다 빅토리아 12월 14일(월) 12:00 Centennial Square 추모 집회·평화 행진 추가(Threads 공개 게시물 기준); 미시간 매디슨하이츠 12월 17일(목) 18:30 ACA 중국계 커뮤니티 센터 촛불 추모회 추가; 오슬로(12월 16일)·마드리드(12월 20일) 추모 모임 추가(확인 대기). 12월 13일 런던 행진 진행됨, CGTN Europe에 따르면 수천 명 참가; 핼리팩스 12/12 행사 진행됨(약 300명, 독자 제보). 주요 사건: 장례식 12월 18일 브루클린 장례식장에서 거행 예정. GoFundMe 모금액 $12,330,472, 기부 160,038건으로 업데이트.",
+      "brief": {
+        "zh": "新增维多利亚、麦迪逊海茨悼念会；伦敦游行已举行",
+        "en": "Victoria & Madison Heights vigils added; London march held",
+        "ko": "빅토리아·매디슨하이츠 추모회 추가; 런던 행진 진행됨"
+      }
+    },
+    {
+      "time": {
+        "zh": "2026-12-12 20:27（柏林时间）",
+        "en": "2026-12-12 20:27 (Berlin time)",
+        "ko": "2026-12-12 20:27(베를린 시간)"
+      },
+      "zh": "新增墨尔本（澳大利亚）12月12日下午声援集会（据 Threads 公开帖）；洛杉矶新增 12月13日（日）16:00 洛杉矶州立历史公园社区烛光追思会；亚特兰大补充 12月12日 Johns Creek 中午场（已举行）；华盛顿 DC 补充 12月12日林肯纪念堂另一场集会；哈利法克斯 12/12 时间定为 12:00–15:00（AST，网友提供）。GoFundMe 更新为 $12,189,543，共 158,341 位捐款人。",
+      "en": "Added a Dec 12 afternoon solidarity rally in Melbourne, Australia (per a public Threads post); Los Angeles adds a community vigil on Sun, Dec 13, 16:00 at Los Angeles State Historic Park; Atlanta adds the Dec 12 midday Johns Creek rally (held); Washington, DC adds a separate Dec 12 gathering at the Lincoln Memorial; Halifax Dec 12 time set to 12:00–15:00 AST (reader-provided). GoFundMe updated to $12,189,543 from 158,341 donors.",
+      "ko": "호주 멜버른 12월 12일 오후 연대 집회 추가(Threads 공개 게시물 기준); 로스앤젤레스에 12월 13일(일) 16:00 Los Angeles State Historic Park 지역사회 촛불 추모회 추가; 애틀랜타에 12월 12일 Johns Creek 낮 집회(진행됨) 추가; 워싱턴 DC에 12월 12일 링컨 기념관 별도 모임 추가; 핼리팩스 12/12 시간 12:00–15:00 AST로 확정(독자 제보). GoFundMe 모금액 $12,189,543, 기부자 158,341명으로 업데이트.",
+      "brief": {
+        "zh": "新增墨尔本集会与洛杉矶12/13烛光追思会",
+        "en": "Melbourne rally added; LA vigil on Dec 13",
+        "ko": "멜버른 집회 추가; LA 12/13 촛불 추모회"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-12 12:00（柏林时间）",
