@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月13日 20:19（柏林时间 CET）",
-    "en": "Last updated: Dec 13, 2026 20:19 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 13일 20:19(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月18日 08:51（柏林时间 CET）",
+    "en": "Last updated: Dec 18, 2026 08:51 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 18일 08:51(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -11447,6 +11447,150 @@
           "href": "https://chineselivesmatter.life/events/"
         }
       ]
+    },
+    {
+      "id": "helsinki",
+      "name": {
+        "zh": "赫尔辛基",
+        "en": "Helsinki",
+        "ko": "헬싱키"
+      },
+      "country": {
+        "zh": "芬兰",
+        "en": "Finland",
+        "ko": "핀란드"
+      },
+      "region": "eu",
+      "lat": 60.1675,
+      "lng": 24.9525,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "Stop Asian Hate Helsinki 和平游行暨悼念活动",
+            "en": "Stop Asian Hate Helsinki Solidarity March & Memorial",
+            "ko": "Stop Asian Hate Helsinki 평화 행진 및 추모 행사"
+          },
+          "date": {
+            "zh": "12月19日（六）",
+            "en": "Sat, Dec 19",
+            "ko": "12월 19일(토)"
+          },
+          "time": {
+            "zh": "13:00 集合（芬兰时间 EET）",
+            "en": "13:00 assembly (EET)",
+            "ko": "13:00 집결(핀란드 시간 EET)"
+          },
+          "venue": {
+            "zh": "起点：Kauppatori（市集广场）→ 终点：Kansalaistori（路线：Kauppatori → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Keskuskatu → Kaivokatu → Asema-aukio → Elielinaukio → Kiasma → Kansalaistori）",
+            "en": "Start: Kauppatori → End: Kansalaistori (Route: Kauppatori → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Keskuskatu → Kaivokatu → Asema-aukio → Elielinaukio → Kiasma → Kansalaistori)",
+            "ko": "출발: Kauppatori → 도착: Kansalaistori(경로: Kauppatori → Pohjoisesplanadi → Unioninkatu → Aleksanterinkatu → Keskuskatu → Kaivokatu → Asema-aukio → Elielinaukio → Kiasma → Kansalaistori)"
+          },
+          "org": {
+            "zh": "Stop Asian Hate Finland（芬兰志愿者自发组织）",
+            "en": "Stop Asian Hate Finland (volunteer grassroots initiative)",
+            "ko": "Stop Asian Hate Finland(핀란드 자원봉사자 자발적 모임)"
+          },
+          "join": {
+            "zh": "免费参加，无需报名；欢迎携带鲜花和 LED 蜡烛，勿带明火",
+            "en": "Free to join, no registration required; flowers and LED candles welcome, no open flames",
+            "ko": "무료 참여, 사전 신청 불필요; 꽃과 LED 촛불 지참 가능, 화기 금지"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "已确认：主办方已发布完整集会须知与游行路线（含开场发言、默哀、游行、宣读声明、社区发言与合唱）；请穿戴防风保暖衣物并遵守现场指引。",
+            "en": "Confirmed: organizers published a full participation guide and route (opening remarks, moment of silence, march, public declaration, speeches, group singing); dress warmly and follow safety volunteers.",
+            "ko": "확인됨: 주최 측이 전체 참가 안내와 행진 경로(개회사, 묵념, 행진, 성명 낭독, 발언, 합창)를 공개함. 방한 복장을 갖추고 현장 안내를 따라 주세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Instagram 公开帖：Stop Asian Hate Helsinki 集会须知与路线",
+            "en": "Public Instagram post: Stop Asian Hate Helsinki participation guide & route",
+            "ko": "Instagram 공개 게시물: Stop Asian Hate Helsinki 참가 안내 및 경로"
+          },
+          "site": {
+            "zh": "Instagram · Stop Asian Hate Finland",
+            "en": "Instagram · Stop Asian Hate Finland",
+            "ko": "Instagram · Stop Asian Hate Finland"
+          },
+          "href": "https://www.instagram.com/p/DhAuzzYDe50/"
+        }
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": {
+        "zh": "哥本哈根",
+        "en": "Copenhagen",
+        "ko": "코펜하겐"
+      },
+      "country": {
+        "zh": "丹麦",
+        "en": "Denmark",
+        "ko": "덴마크"
+      },
+      "region": "eu",
+      "lat": 55.6759,
+      "lng": 12.5683,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "Justice for Jacky Liang 悼念集会与反亚裔仇恨声援",
+            "en": "Justice for Jacky Liang Memorial & Solidarity Gathering",
+            "ko": "Justice for Jacky Liang 추모 집회 및 반아시아 혐오 연대"
+          },
+          "date": {
+            "zh": "12月19日（六）",
+            "en": "Sat, Dec 19",
+            "ko": "12월 19일(토)"
+          },
+          "time": {
+            "zh": "12:00–15:00（丹麦时间 CET）",
+            "en": "12:00–15:00 (CET)",
+            "ko": "12:00–15:00(덴마크 시간 CET)"
+          },
+          "venue": {
+            "zh": "哥本哈根市政厅广场 Rådhuspladsen",
+            "en": "Rådhuspladsen (City Hall Square), Copenhagen",
+            "ko": "코펜하겐 시청 광장 Rådhuspladsen"
+          },
+          "org": {
+            "zh": "Justice for Jacky_CPH（丹麦社区倡议账号）",
+            "en": "Justice for Jacky_CPH (community initiative in Denmark)",
+            "ko": "Justice for Jacky_CPH(덴마크 지역사회 이니셔티브)"
+          },
+          "join": {
+            "zh": "现场参加，无需报名；海报附有 WhatsApp 群二维码可了解更多信息",
+            "en": "Attend in person, no registration required; poster includes a WhatsApp QR code for more info",
+            "ko": "현장 참석, 사전 신청 불필요; 포스터의 WhatsApp QR 코드로 추가 정보 확인 가능"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "已确认：由当地声援账号公开发布海报，纪念梁杰财并反对反亚裔仇恨与歧视。",
+            "en": "Confirmed: poster published by the local solidarity initiative to remember Jacky Liang and stand against anti-Asian hate and discrimination.",
+            "ko": "확인됨: 현지 연대 계정이 포스터를 공식 공개했으며, 재키 량을 추모하고 반아시아 혐오와 차별에 반대합니다."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Instagram 公开帖：哥本哈根 12/19 悼念集会海报",
+            "en": "Public Instagram post: Copenhagen Dec 19 memorial gathering poster",
+            "ko": "Instagram 공개 게시물: 코펜하겐 12/19 추모 집회 포스터"
+          },
+          "site": {
+            "zh": "Instagram · Justice for Jacky_CPH",
+            "en": "Instagram · Justice for Jacky_CPH",
+            "ko": "Instagram · Justice for Jacky_CPH"
+          },
+          "href": "https://www.instagram.com/p/Dg1OWRAtBJ0/"
+        }
+      ]
     }
   ],
   "footer": {
@@ -12910,6 +13054,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-18 08:51（柏林时间）",
+        "en": "2026-12-18 08:51 (Berlin time)",
+        "ko": "2026-12-18 08:51(베를린 시간)"
+      },
+      "zh": "新增赫尔辛基（芬兰）12月19日（六）13:00 集合 Stop Asian Hate Helsinki 和平游行暨悼念活动，从 Kauppatori 游行至 Kansalaistori（据 Instagram 公开帖）；新增哥本哈根（丹麦）12月19日（六）12:00–15:00 市政厅广场 Rådhuspladsen 悼念集会（据 Instagram 公开帖）。",
+      "en": "Added the Stop Asian Hate Helsinki solidarity march & memorial in Helsinki, Finland on Sat, Dec 19, assembly 13:00, marching from Kauppatori to Kansalaistori (per a public Instagram post); added a memorial & solidarity gathering in Copenhagen, Denmark on Sat, Dec 19, 12:00–15:00 at Rådhuspladsen (per a public Instagram post).",
+      "ko": "핀란드 헬싱키 12월 19일(토) 13:00 집결 Stop Asian Hate Helsinki 평화 행진 및 추모 행사 추가, Kauppatori에서 Kansalaistori까지 행진(Instagram 공개 게시물 기준); 덴마크 코펜하겐 12월 19일(토) 12:00–15:00 시청 광장 Rådhuspladsen 추모 집회 추가(Instagram 공개 게시물 기준).",
+      "brief": {
+        "zh": "新增赫尔辛基、哥本哈根 12/19 活动",
+        "en": "Helsinki & Copenhagen Dec 19 events added",
+        "ko": "헬싱키·코펜하겐 12/19 행사 추가"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-13 20:19（柏林时间）",
